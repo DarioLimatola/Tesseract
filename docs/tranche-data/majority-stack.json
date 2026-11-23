@@ -1,0 +1,389 @@
+{
+  "schema_version": 1,
+  "status": "candidate",
+  "suite": "majority-stack",
+  "generator": "xoshiro256ss-splitmix64/tesseract-lab-v1",
+  "source_fingerprint_blake3": "252e0d09e3e61cd72f21c17e23bfabd3a68479946f583a265ebff7a5bb73a44d",
+  "engine_version": "0.1.0",
+  "monade_revision": "d6e1b8a99b408a288529d059c81551a9135a5ffc",
+  "entity_bits": 4096,
+  "seeds": [
+    11,
+    29,
+    47,
+    71,
+    101
+  ],
+  "runs": [
+    {
+      "seed": 11,
+      "split_sizes": [
+        256,
+        128,
+        128
+      ],
+      "train_validation_curve": [
+        [
+          132,
+          52
+        ],
+        [
+          188,
+          95
+        ],
+        [
+          181,
+          104
+        ],
+        [
+          235,
+          121
+        ],
+        [
+          182,
+          95
+        ],
+        [
+          202,
+          117
+        ],
+        [
+          235,
+          121
+        ],
+        [
+          188,
+          102
+        ],
+        [
+          235,
+          121
+        ],
+        [
+          204,
+          111
+        ],
+        [
+          184,
+          117
+        ],
+        [
+          185,
+          107
+        ],
+        [
+          163,
+          82
+        ]
+      ],
+      "holdout_correct": 75,
+      "frozen_hidden_correct": 92,
+      "no_learning_correct": 72,
+      "ablate_hidden_correct": 92,
+      "ablate_output_correct": 68,
+      "shallow_ternary_correct": 83,
+      "shallow_weighted_correct": 128,
+      "hidden_output_changes": [
+        412,
+        215
+      ],
+      "gate_passed": false
+    },
+    {
+      "seed": 29,
+      "split_sizes": [
+        256,
+        128,
+        128
+      ],
+      "train_validation_curve": [
+        [
+          136,
+          48
+        ],
+        [
+          206,
+          84
+        ],
+        [
+          151,
+          71
+        ],
+        [
+          171,
+          95
+        ],
+        [
+          201,
+          104
+        ],
+        [
+          187,
+          84
+        ],
+        [
+          201,
+          104
+        ],
+        [
+          199,
+          97
+        ],
+        [
+          171,
+          83
+        ],
+        [
+          186,
+          94
+        ],
+        [
+          220,
+          113
+        ],
+        [
+          188,
+          109
+        ],
+        [
+          206,
+          107
+        ]
+      ],
+      "holdout_correct": 111,
+      "frozen_hidden_correct": 100,
+      "no_learning_correct": 72,
+      "ablate_hidden_correct": 92,
+      "ablate_output_correct": 77,
+      "shallow_ternary_correct": 88,
+      "shallow_weighted_correct": 119,
+      "hidden_output_changes": [
+        401,
+        205
+      ],
+      "gate_passed": false
+    },
+    {
+      "seed": 47,
+      "split_sizes": [
+        256,
+        128,
+        128
+      ],
+      "train_validation_curve": [
+        [
+          152,
+          48
+        ],
+        [
+          210,
+          100
+        ],
+        [
+          215,
+          94
+        ],
+        [
+          200,
+          88
+        ],
+        [
+          139,
+          51
+        ],
+        [
+          206,
+          94
+        ],
+        [
+          152,
+          45
+        ],
+        [
+          220,
+          86
+        ],
+        [
+          191,
+          78
+        ],
+        [
+          198,
+          90
+        ],
+        [
+          224,
+          100
+        ],
+        [
+          199,
+          87
+        ],
+        [
+          184,
+          98
+        ]
+      ],
+      "holdout_correct": 86,
+      "frozen_hidden_correct": 84,
+      "no_learning_correct": 56,
+      "ablate_hidden_correct": 96,
+      "ablate_output_correct": 81,
+      "shallow_ternary_correct": 94,
+      "shallow_weighted_correct": 128,
+      "hidden_output_changes": [
+        369,
+        243
+      ],
+      "gate_passed": false
+    },
+    {
+      "seed": 71,
+      "split_sizes": [
+        256,
+        128,
+        128
+      ],
+      "train_validation_curve": [
+        [
+          132,
+          68
+        ],
+        [
+          217,
+          111
+        ],
+        [
+          192,
+          97
+        ],
+        [
+          187,
+          99
+        ],
+        [
+          171,
+          85
+        ],
+        [
+          201,
+          107
+        ],
+        [
+          237,
+          120
+        ],
+        [
+          182,
+          87
+        ],
+        [
+          171,
+          91
+        ],
+        [
+          171,
+          85
+        ],
+        [
+          182,
+          87
+        ],
+        [
+          171,
+          85
+        ],
+        [
+          237,
+          120
+        ]
+      ],
+      "holdout_correct": 115,
+      "frozen_hidden_correct": 92,
+      "no_learning_correct": 56,
+      "ablate_hidden_correct": 92,
+      "ablate_output_correct": 50,
+      "shallow_ternary_correct": 93,
+      "shallow_weighted_correct": 108,
+      "hidden_output_changes": [
+        349,
+        188
+      ],
+      "gate_passed": false
+    },
+    {
+      "seed": 101,
+      "split_sizes": [
+        256,
+        128,
+        128
+      ],
+      "train_validation_curve": [
+        [
+          136,
+          64
+        ],
+        [
+          201,
+          78
+        ],
+        [
+          213,
+          92
+        ],
+        [
+          200,
+          83
+        ],
+        [
+          169,
+          84
+        ],
+        [
+          202,
+          81
+        ],
+        [
+          170,
+          63
+        ],
+        [
+          187,
+          82
+        ],
+        [
+          208,
+          93
+        ],
+        [
+          217,
+          90
+        ],
+        [
+          217,
+          90
+        ],
+        [
+          213,
+          94
+        ],
+        [
+          217,
+          90
+        ]
+      ],
+      "holdout_correct": 93,
+      "frozen_hidden_correct": 80,
+      "no_learning_correct": 56,
+      "ablate_hidden_correct": 104,
+      "ablate_output_correct": 68,
+      "shallow_ternary_correct": 81,
+      "shallow_weighted_correct": 128,
+      "hidden_output_changes": [
+        345,
+        178
+      ],
+      "gate_passed": false
+    }
+  ]
+}

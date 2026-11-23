@@ -1,0 +1,175 @@
+{
+  "schema_version": 1,
+  "baseline_commit": "7347342eda38a50bc97d9cf57b889f616b00e78a",
+  "candidate": "source tree accompanying this report",
+  "monade_commit": "d6e1b8a99b408a288529d059c81551a9135a5ffc",
+  "cpu": "Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz",
+  "rustc": "1.97.0 (2d8144b78 2026-07-07)",
+  "compiler_flags": "-C target-cpu=x86-64-v3",
+  "conditions": "Same shared Linux host, lockfile builds, sequential baseline then candidate. Host load and allocator state vary.",
+  "command": "cargo build --locked --release -p tesseract-run; tesseract run configs/<task>.toml --threads 1 --out <run-root>",
+  "snapshot_format": "TSNP v1 (little-endian u32 version, postcard body)",
+  "measurement": "Linux wait4 on the released CLI only, excluding compilation. max_rss_kib is peak resident memory of the full CLI process including data, evaluation and snapshots. Timings are single observations per task.",
+  "runs": [
+    {
+      "config": "configs/test1_majority.toml",
+      "effective_config_sha256": "b81f9453ce29d4c6e24a3e499791c350bbb95aa60e816bcf7d71c0eb75b93e03",
+      "seed": 1,
+      "train_examples": 40000,
+      "holdout_examples": 10000,
+      "holdout_semantics": "New examples from the same hidden rule.",
+      "pass_threshold": 0.99,
+      "baseline": {
+        "user_s": 3.604162,
+        "system_s": 0.061369,
+        "elapsed_s": 6.726592081999996,
+        "max_rss_kib": 18320,
+        "final_holdout_accuracy": 1.0,
+        "first_perfect_step": 10000,
+        "baselines": {
+          "chance": 0.5053
+        },
+        "passed": true
+      },
+      "candidate": {
+        "user_s": 2.9515279999999997,
+        "system_s": 0.032222,
+        "elapsed_s": 3.866780637999966,
+        "max_rss_kib": 18488,
+        "final_holdout_accuracy": 1.0,
+        "first_perfect_step": 10000,
+        "baselines": {
+          "chance": 0.5053
+        },
+        "passed": true
+      },
+      "effective_config_identical": true,
+      "equal_metric_checkpoints": 21,
+      "named_metrics_excluded_from_equality": [
+        "steps_per_second",
+        "micros_per_token"
+      ],
+      "snapshot_sha256_identical_in_both_runs": {
+        "step-000000000.tsnp": "5b000d585b4afa4376f3f269f55c0e04c38327f8cdef348ee7c40817d9e5bfba",
+        "step-000010000.tsnp": "a11e125eb71b075ff36bf3df8fecf38656c978d8dc601265181432a1f317a3aa",
+        "step-000020000.tsnp": "fc1e89d50e52e00a9933f9f4c66d7d7d177f846bca32b98322fe4cf1e35cacae",
+        "step-000030000.tsnp": "fb9a1880bcae1fe4d0238b862513ea4e186e9c37597f177df6610e68d6d761dd",
+        "step-000040000.tsnp": "a7ab49a761b6348207298c97644005a7757ca82f704fce29c01425ade5387d1c"
+      }
+    },
+    {
+      "config": "configs/test2_recall.toml",
+      "effective_config_sha256": "c4abfe14650ccbb5302f5668798f8e3da19c5b6d132daac84add45322ee99760",
+      "seed": 1,
+      "train_examples": 1000,
+      "holdout_examples": 1000,
+      "holdout_semantics": "Noisy queries over key-value pairs stored during training.",
+      "pass_threshold": 0.99,
+      "baseline": {
+        "user_s": 2.147633,
+        "system_s": 0.0737,
+        "elapsed_s": 3.1055011589999992,
+        "max_rss_kib": 58600,
+        "final_holdout_accuracy": 1.0,
+        "first_perfect_step": 1000,
+        "baselines": {
+          "chance": 0.001,
+          "nearest_neighbour": 1.0
+        },
+        "passed": true
+      },
+      "candidate": {
+        "user_s": 1.495935,
+        "system_s": 0.090001,
+        "elapsed_s": 1.6243988359999548,
+        "max_rss_kib": 58888,
+        "final_holdout_accuracy": 1.0,
+        "first_perfect_step": 1000,
+        "baselines": {
+          "chance": 0.001,
+          "nearest_neighbour": 1.0
+        },
+        "passed": true
+      },
+      "effective_config_identical": true,
+      "equal_metric_checkpoints": 5,
+      "named_metrics_excluded_from_equality": [
+        "steps_per_second",
+        "micros_per_token"
+      ],
+      "snapshot_sha256_identical_in_both_runs": {
+        "step-000000000.tsnp": "7870710bfa4db3c056514bbf266382f7656779ef6ec26ccab877f41f5d9d9cd3",
+        "step-000001000.tsnp": "d495abd92f1a6b8b0bd417d7dba9228104a5c86f5b457b2071cacfb87c341498"
+      }
+    },
+    {
+      "config": "configs/test3_lookup.toml",
+      "effective_config_sha256": "64d68dbd14b8cd32e408347b9fcf5d0c0122a7734b9d30315bbef36a8fe985ca",
+      "seed": 1,
+      "train_examples": 5000,
+      "holdout_examples": 2000,
+      "holdout_semantics": "New lookup sequences.",
+      "pass_threshold": 0.95,
+      "baseline": {
+        "user_s": 0.785342,
+        "system_s": 0.038733,
+        "elapsed_s": 1.0900506619999817,
+        "max_rss_kib": 21356,
+        "final_holdout_accuracy": 1.0,
+        "first_perfect_step": 1500,
+        "baselines": {
+          "chance": 0.0625,
+          "last_value": 0.197,
+          "nearest_record": 0.204
+        },
+        "passed": true
+      },
+      "candidate": {
+        "user_s": 0.562353,
+        "system_s": 0.027315,
+        "elapsed_s": 0.5909765410000318,
+        "max_rss_kib": 21440,
+        "final_holdout_accuracy": 1.0,
+        "first_perfect_step": 1500,
+        "baselines": {
+          "chance": 0.0625,
+          "last_value": 0.197,
+          "nearest_record": 0.204
+        },
+        "passed": true
+      },
+      "effective_config_identical": true,
+      "equal_metric_checkpoints": 21,
+      "named_metrics_excluded_from_equality": [
+        "steps_per_second",
+        "micros_per_token"
+      ],
+      "snapshot_sha256_identical_in_both_runs": {
+        "step-000000000.tsnp": "8b69e28415e41b0e2ccf648a1df73b4d4438ee3b0489b7895c45ffdc978f72af",
+        "step-000001000.tsnp": "e9108ce6d9875caeee98e6043664584c171df315b66a443d565dbf1e7ccc103b",
+        "step-000002000.tsnp": "9ba6ed8d979bc869443cbbdd643fa4ba74600c496ceeb28e5b18dea0053c9d3e",
+        "step-000003000.tsnp": "787577949eafff9442d0f0f3cafea93b79b7eba088cbd78da867b3750ba2ed6b",
+        "step-000004000.tsnp": "ef1e86b4c437722eae85e620b617a60d464607b4f55f81f41a23f13d4db92d8c",
+        "step-000005000.tsnp": "fe294431941f1d61d96911820b5eedb56a87658ea8699314dd35f93e513810a5"
+      }
+    }
+  ],
+  "desktop_replay": {
+    "source": "Historical test1-majority run, seed 1, 40000 steps",
+    "command": "tesseract-monitor --open <baseline-run> --screenshot <png>",
+    "backend": "Xorg dummy, software OpenGL",
+    "exit_codes": [
+      0,
+      0
+    ],
+    "size_px": [
+      1360,
+      900
+    ],
+    "pixels_identical": true,
+    "png_sha256": {
+      "baseline": "80f5cef8606eee7a488d95385508a1d687a723b2a0fc6d855d6a65d6033c3351",
+      "candidate": "80f5cef8606eee7a488d95385508a1d687a723b2a0fc6d855d6a65d6033c3351"
+    }
+  }
+}

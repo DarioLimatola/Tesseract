@@ -1,0 +1,238 @@
+{
+  "schema_version": 1,
+  "baseline_commit": "7347342eda38a50bc97d9cf57b889f616b00e78a",
+  "candidate": "source tree accompanying this report",
+  "monade_commit": "d6e1b8a99b408a288529d059c81551a9135a5ffc",
+  "cpu": "Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz",
+  "rustc": "1.97.0 (2d8144b78 2026-07-07)",
+  "compiler_flags": "-C target-cpu=x86-64-v3",
+  "conditions": "Same shared Linux host, lockfile builds, sequential baseline then candidate. Host load and allocator state vary.",
+  "command": "cargo bench --locked -p tesseract-core",
+  "sample_size": 30,
+  "warmup_ms": 500,
+  "measurement_s": 2,
+  "measurement": "Criterion 95% confidence intervals from one benchmark session per build, in nanoseconds. Non-isolated virtual host. Kernel results cannot establish a sustained speedup or slowdown on their own.",
+  "kernels": [
+    {
+      "kernel": "entity/match_count (one entity)",
+      "baseline": {
+        "lo_ns": 42.428,
+        "estimate_ns": 47.664,
+        "hi_ns": 53.442
+      },
+      "candidate": {
+        "lo_ns": 34.913,
+        "estimate_ns": 38.354,
+        "hi_ns": 42.305
+      }
+    },
+    {
+      "kernel": "entity/match_count reference",
+      "baseline": {
+        "lo_ns": 10082.0,
+        "estimate_ns": 11850.0,
+        "hi_ns": 13782.0
+      },
+      "candidate": {
+        "lo_ns": 6478.6,
+        "estimate_ns": 7864.8,
+        "hi_ns": 9068.699999999999
+      }
+    },
+    {
+      "kernel": "entity/rotate axis 0",
+      "baseline": {
+        "lo_ns": 123.99,
+        "estimate_ns": 141.75,
+        "hi_ns": 157.12
+      },
+      "candidate": {
+        "lo_ns": 49.958,
+        "estimate_ns": 57.167,
+        "hi_ns": 68.229
+      }
+    },
+    {
+      "kernel": "entity/rotate axis 1",
+      "baseline": {
+        "lo_ns": 92.784,
+        "estimate_ns": 111.37,
+        "hi_ns": 130.08
+      },
+      "candidate": {
+        "lo_ns": 44.624,
+        "estimate_ns": 46.617,
+        "hi_ns": 49.059
+      }
+    },
+    {
+      "kernel": "entity/rotate axis 2",
+      "baseline": {
+        "lo_ns": 396.74,
+        "estimate_ns": 471.3,
+        "hi_ns": 563.26
+      },
+      "candidate": {
+        "lo_ns": 296.96,
+        "estimate_ns": 318.36,
+        "hi_ns": 340.15
+      }
+    },
+    {
+      "kernel": "entity/rotate axis 3",
+      "baseline": {
+        "lo_ns": 116.59,
+        "estimate_ns": 136.66,
+        "hi_ns": 162.1
+      },
+      "candidate": {
+        "lo_ns": 74.578,
+        "estimate_ns": 78.296,
+        "hi_ns": 82.216
+      }
+    },
+    {
+      "kernel": "state/add_votes (one entity)",
+      "baseline": {
+        "lo_ns": 1968.9,
+        "estimate_ns": 2338.0,
+        "hi_ns": 2713.2999999999997
+      },
+      "candidate": {
+        "lo_ns": 1851.6999999999998,
+        "estimate_ns": 1958.1,
+        "hi_ns": 2086.5
+      }
+    },
+    {
+      "kernel": "state/token (read sign bits)",
+      "baseline": {
+        "lo_ns": 2015.3,
+        "estimate_ns": 2199.2,
+        "hi_ns": 2482.7
+      },
+      "candidate": {
+        "lo_ns": 939.95,
+        "estimate_ns": 1000.1999999999999,
+        "hi_ns": 1092.7
+      }
+    },
+    {
+      "kernel": "counters/accumulate (one entity)",
+      "baseline": {
+        "lo_ns": 1902.4,
+        "estimate_ns": 1976.0,
+        "hi_ns": 2062.9
+      },
+      "candidate": {
+        "lo_ns": 1418.0,
+        "estimate_ns": 1488.8999999999999,
+        "hi_ns": 1594.9
+      }
+    },
+    {
+      "kernel": "unit/learn (one error-driven step)",
+      "baseline": {
+        "lo_ns": 22664.0,
+        "estimate_ns": 25733.0,
+        "hi_ns": 28527.0
+      },
+      "candidate": {
+        "lo_ns": 7879.2,
+        "estimate_ns": 8124.000000000001,
+        "hi_ns": 8484.0
+      }
+    },
+    {
+      "kernel": "memory/forward, 4096 units, one token",
+      "baseline": {
+        "lo_ns": 348600.0,
+        "estimate_ns": 403580.0,
+        "hi_ns": 460430.0
+      },
+      "candidate": {
+        "lo_ns": 204430.0,
+        "estimate_ns": 222490.0,
+        "hi_ns": 236940.0
+      }
+    },
+    {
+      "kernel": "memory/match only, 4096 units, one token",
+      "baseline": {
+        "lo_ns": 245920.0,
+        "estimate_ns": 267660.0,
+        "hi_ns": 295620.0
+      },
+      "candidate": {
+        "lo_ns": 261820.0,
+        "estimate_ns": 275160.0,
+        "hi_ns": 290500.0
+      }
+    },
+    {
+      "kernel": "memory/forward_batch, 4096 units, 64 tokens",
+      "baseline": {
+        "lo_ns": 10319000.0,
+        "estimate_ns": 12269000.0,
+        "hi_ns": 14336000.0
+      },
+      "candidate": {
+        "lo_ns": 7858400.0,
+        "estimate_ns": 9091100.0,
+        "hi_ns": 10420000.0
+      }
+    },
+    {
+      "kernel": "memory/learn (recruit), one pair",
+      "baseline": {
+        "lo_ns": 48261.0,
+        "estimate_ns": 54162.0,
+        "hi_ns": 60553.0
+      },
+      "candidate": {
+        "lo_ns": 32777.0,
+        "estimate_ns": 36237.0,
+        "hi_ns": 39372.0
+      }
+    },
+    {
+      "kernel": "attention/scores, 256 candidates, one head",
+      "baseline": {
+        "lo_ns": 13600.0,
+        "estimate_ns": 13971.0,
+        "hi_ns": 14350.0
+      },
+      "candidate": {
+        "lo_ns": 11740.0,
+        "estimate_ns": 12263.0,
+        "hi_ns": 12813.0
+      }
+    },
+    {
+      "kernel": "attention/forward, 256 candidates, one head",
+      "baseline": {
+        "lo_ns": 19053.0,
+        "estimate_ns": 19980.0,
+        "hi_ns": 21056.0
+      },
+      "candidate": {
+        "lo_ns": 16633.0,
+        "estimate_ns": 17555.0,
+        "hi_ns": 18703.0
+      }
+    },
+    {
+      "kernel": "attention/learn, 8 candidates",
+      "baseline": {
+        "lo_ns": 10060.0,
+        "estimate_ns": 10364.0,
+        "hi_ns": 10634.0
+      },
+      "candidate": {
+        "lo_ns": 6438.3,
+        "estimate_ns": 7344.599999999999,
+        "hi_ns": 8236.3
+      }
+    }
+  ]
+}

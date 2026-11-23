@@ -1,0 +1,53 @@
+name: checks
+
+on:
+  push:
+  pull_request:
+
+env:
+  CARGO_TERM_COLOR: always
+  # Overrides `build.rustflags` in .cargo/config.toml, which asks for
+  # `target-cpu=native`. That is right on one machine and wrong here: the
+  # runners change processor between runs, and the restored cache then
+  # holds build scripts and proc macros compiled for instructions this
+  # machine does not have, so the compiler itself dies with SIGILL.
+  RUSTFLAGS: ""
+
+jobs:
+  checks:
+    # The gate: formatting and tests. These do not change when the compiler
+    # is released anew, so a red gate means the code is wrong.
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          components: rustfmt
+      - uses: Swatinem/rust-cache@v2
+      - name: Toolchain
+        run: rustc --version
+      - name: Formatting
+        run: cargo fmt --all -- --check
+      - name: Tests (kernel checks and tests 0 to 3)
+        run: cargo test --workspace --locked --all-features
+      - name: Benchmarks build
+        run: cargo bench --workspace --no-run
+
+  lints:
+    # Advisory, on purpose. `-D warnings` turns every lint into an error, so
+    # a new compiler release can turn this red with no change to the code —
+    # which is what happened on 2026-11-17, when the runner moved to 1.100
+    # while development was on 1.97. Keep it green, but never let it block a
+    # merge on its own.
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          components: clippy
+      - uses: Swatinem/rust-cache@v2
+      - name: Toolchain
+        run: cargo clippy --version
+      - name: Lints
+        run: cargo clippy --workspace --all-targets -- -D warnings

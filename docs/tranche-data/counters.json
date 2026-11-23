@@ -1,0 +1,4829 @@
+{
+  "schema_version": 1,
+  "status": "candidate",
+  "suite": "counters",
+  "generator": "xoshiro256ss-splitmix64/tesseract-lab-v1",
+  "source_fingerprint_blake3": "110d79932c466ae5c93d943c17bce1ecb98c6ad4f9f73ef80d47b6b764fbd892",
+  "engine_version": "0.1.0",
+  "monade_revision": "d6e1b8a99b408a288529d059c81551a9135a5ffc",
+  "entity_bits": 4096,
+  "seeds": [
+    11,
+    29,
+    47,
+    71,
+    101
+  ],
+  "runs": [
+    {
+      "seed": 11,
+      "lanes": 4096,
+      "lanes_per_link": 8,
+      "epochs": 16,
+      "examples_per_epoch": 3584,
+      "noise_per_mille": 100,
+      "trials": [
+        {
+          "task": "shared_polarity",
+          "model": "frozen_identity",
+          "validation_curve": [
+            [
+              1,
+              {
+                "seen_correct": 0,
+                "seen_total": 3584,
+                "novel_correct": 0,
+                "novel_total": 512
+              }
+            ],
+            [
+              2,
+              {
+                "seen_correct": 0,
+                "seen_total": 3584,
+                "novel_correct": 0,
+                "novel_total": 512
+              }
+            ],
+            [
+              4,
+              {
+                "seen_correct": 0,
+                "seen_total": 3584,
+                "novel_correct": 0,
+                "novel_total": 512
+              }
+            ],
+            [
+              8,
+              {
+                "seen_correct": 0,
+                "seen_total": 3584,
+                "novel_correct": 0,
+                "novel_total": 512
+              }
+            ],
+            [
+              16,
+              {
+                "seen_correct": 0,
+                "seen_total": 3584,
+                "novel_correct": 0,
+                "novel_total": 512
+              }
+            ]
+          ],
+          "holdout": {
+            "seen_correct": 0,
+            "seen_total": 3584,
+            "novel_correct": 0,
+            "novel_total": 512
+          },
+          "changes": {
+            "evidence_updates": 0,
+            "plastic_link_changes": 0,
+            "representation_mutations": 0,
+            "width_promotions": 0,
+            "topology_changes": 0
+          },
+          "model_bytes": 0,
+          "global_width_bits": null,
+          "train_ns": 371,
+          "holdout_ns": 23442
+        },
+        {
+          "task": "shared_polarity",
+          "model": "historical_synaptic_i16",
+          "validation_curve": [
+            [
+              1,
+              {
+                "seen_correct": 0,
+                "seen_total": 3584,
+                "novel_correct": 0,
+                "novel_total": 512
+              }
+            ],
+            [
+              2,
+              {
+                "seen_correct": 2883,
+                "seen_total": 3584,
+                "novel_correct": 0,
+                "novel_total": 512
+              }
+            ],
+            [
+              4,
+              {
+                "seen_correct": 3443,
+                "seen_total": 3584,
+                "novel_correct": 0,
+                "novel_total": 512
+              }
+            ],
+            [
+              8,
+              {
+                "seen_correct": 3574,
+                "seen_total": 3584,
+                "novel_correct": 0,
+                "novel_total": 512
+              }
+            ],
+            [
+              16,
+              {
+                "seen_correct": 3584,
+                "seen_total": 3584,
+                "novel_correct": 0,
+                "novel_total": 512
+              }
+            ]
+          ],
+          "holdout": {
+            "seen_correct": 3584,
+            "seen_total": 3584,
+            "novel_correct": 0,
+            "novel_total": 512
+          },
+          "changes": {
+            "evidence_updates": 57344,
+            "plastic_link_changes": 3619,
+            "representation_mutations": 0,
+            "width_promotions": 0,
+            "topology_changes": 0
+          },
+          "model_bytes": 9792,
+          "global_width_bits": null,
+          "train_ns": 15835475,
+          "holdout_ns": 21600
+        },
+        {
+          "task": "shared_polarity",
+          "model": "global_saturating_i16",
+          "validation_curve": [
+            [
+              1,
+              {
+                "seen_correct": 3584,
+                "seen_total": 3584,
+                "novel_correct": 512,
+                "novel_total": 512
+              }
+            ],
+            [
+              2,
+              {
+                "seen_correct": 3584,
+                "seen_total": 3584,
+                "novel_correct": 512,
+                "novel_total": 512
+              }
+            ],
+            [
+              4,
+              {
+                "seen_correct": 3584,
+                "seen_total": 3584,
+                "novel_correct": 512,
+                "novel_total": 512
+              }
+            ],
+            [
+              8,
+              {
+                "seen_correct": 3584,
+                "seen_total": 3584,
+                "novel_correct": 512,
+                "novel_total": 512
+              }
+            ],
+            [
+              16,
+              {
+                "seen_correct": 3584,
+                "seen_total": 3584,
+                "novel_correct": 512,
+                "novel_total": 512
+              }
+            ]
+          ],
+          "holdout": {
+            "seen_correct": 3584,
+            "seen_total": 3584,
+            "novel_correct": 512,
+            "novel_total": 512
+          },
+          "changes": {
+            "evidence_updates": 44285,
+            "plastic_link_changes": 1,
+            "representation_mutations": 0,
+            "width_promotions": 0,
+            "topology_changes": 0
+          },
+          "model_bytes": 26,
+          "global_width_bits": 16,
+          "train_ns": 410629,
+          "holdout_ns": 11003
+        },
+        {
+          "task": "shared_polarity",
+          "model": "global_adaptive_i16_i32_i64",
+          "validation_curve": [
+            [
+              1,
+              {
+                "seen_correct": 3584,
+                "seen_total": 3584,
+                "novel_correct": 512,
+                "novel_total": 512
+              }
+            ],
+            [
+              2,
+              {
+                "seen_correct": 3584,
+                "seen_total": 3584,
+                "novel_correct": 512,
+                "novel_total": 512
+              }
+            ],
+            [
+              4,
+              {
+                "seen_correct": 3584,
+                "seen_total": 3584,
+                "novel_correct": 512,
+                "novel_total": 512
+              }
+            ],
+            [
+              8,
+              {
+                "seen_correct": 3584,
+                "seen_total": 3584,
+                "novel_correct": 512,
+                "novel_total": 512
+              }
+            ],
+            [
+              16,
+              {
+                "seen_correct": 3584,
+                "seen_total": 3584,
+                "novel_correct": 512,
+                "novel_total": 512
+              }
+            ]
+          ],
+          "holdout": {
+            "seen_correct": 3584,
+            "seen_total": 3584,
+            "novel_correct": 512,
+            "novel_total": 512
+          },
+          "changes": {
+            "evidence_updates": 57344,
+            "plastic_link_changes": 1,
+            "representation_mutations": 0,
+            "width_promotions": 1,
+            "topology_changes": 0
+          },
+          "model_bytes": 28,
+          "global_width_bits": 32,
+          "train_ns": 4368939,
+          "holdout_ns": 27900
+        },
+        {
+          "task": "shared_polarity",
+          "model": "link_only",
+          "validation_curve": [
+            [
+              1,
+              {
+                "seen_correct": 3556,
+                "seen_total": 3584,
+                "novel_correct": 508,
+                "novel_total": 512
+              }
+            ],
+            [
+              2,
+              {
+                "seen_correct": 3584,
+                "seen_total": 3584,
+                "novel_correct": 512,
+                "novel_total": 512
+              }
+            ],
+            [
+              4,
+              {
+                "seen_correct": 3584,
+                "seen_total": 3584,
+                "novel_correct": 512,
+                "novel_total": 512
+              }
+            ],
+            [
+              8,
+              {
+                "seen_correct": 3584,
+                "seen_total": 3584,
+                "novel_correct": 512,
+                "novel_total": 512
+              }
+            ],
+            [
+              16,
+              {
+                "seen_correct": 3584,
+                "seen_total": 3584,
+                "novel_correct": 512,
+                "novel_total": 512
+              }
+            ]
+          ],
+          "holdout": {
+            "seen_correct": 3584,
+            "seen_total": 3584,
+            "novel_correct": 512,
+            "novel_total": 512
+          },
+          "changes": {
+            "evidence_updates": 57344,
+            "plastic_link_changes": 638,
+            "representation_mutations": 0,
+            "width_promotions": 0,
+            "topology_changes": 0
+          },
+          "model_bytes": 1072,
+          "global_width_bits": null,
+          "train_ns": 317693,
+          "holdout_ns": 10420
+        },
+        {
+          "task": "shared_polarity",
+          "model": "link_local_bit_mutation",
+          "validation_curve": [
+            [
+              1,
+              {
+                "seen_correct": 3276,
+                "seen_total": 3584,
+                "novel_correct": 508,
+                "novel_total": 512
+              }
+            ],
+            [
+              2,
+              {
+                "seen_correct": 3215,
+                "seen_total": 3584,
+                "novel_correct": 512,
+                "novel_total": 512
+              }
+            ],
+            [
+              4,
+              {
+                "seen_correct": 3260,
+                "seen_total": 3584,
+                "novel_correct": 512,
+                "novel_total": 512
+              }
+            ],
+            [
+              8,
+              {
+                "seen_correct": 3243,
+                "seen_total": 3584,
+                "novel_correct": 512,
+                "novel_total": 512
+              }
+            ],
+            [
+              16,
+              {
+                "seen_correct": 3210,
+                "seen_total": 3584,
+                "novel_correct": 512,
+                "novel_total": 512
+              }
+            ]
+          ],
+          "holdout": {
+            "seen_correct": 3210,
+            "seen_total": 3584,
+            "novel_correct": 512,
+            "novel_total": 512
+          },
+          "changes": {
+            "evidence_updates": 57344,
+            "plastic_link_changes": 638,
+            "representation_mutations": 9962,
+            "width_promotions": 0,
+            "topology_changes": 0
+          },
+          "model_bytes": 1584,
+          "global_width_bits": null,
+          "train_ns": 632232,
+          "holdout_ns": 11170
+        },
+        {
+          "task": "shared_polarity",
+          "model": "link_sparse_conflict_evidence",
+          "validation_curve": [
+            [
+              1,
+              {
+                "seen_correct": 3556,
+                "seen_total": 3584,
+                "novel_correct": 508,
+                "novel_total": 512
+              }
+            ],
+            [
+              2,
+              {
+                "seen_correct": 3575,
+                "seen_total": 3584,
+                "novel_correct": 512,
+                "novel_total": 512
+              }
+            ],
+            [
+              4,
+              {
+                "seen_correct": 3552,
+                "seen_total": 3584,
+                "novel_correct": 512,
+                "novel_total": 512
+              }
+            ],
+            [
+              8,
+              {
+                "seen_correct": 3548,
+                "seen_total": 3584,
+                "novel_correct": 512,
+                "novel_total": 512
+              }
+            ],
+            [
+              16,
+              {
+                "seen_correct": 3567,
+                "seen_total": 3584,
+                "novel_correct": 512,
+                "novel_total": 512
+              }
+            ]
+          ],
+          "holdout": {
+            "seen_correct": 3567,
+            "seen_total": 3584,
+            "novel_correct": 512,
+            "novel_total": 512
+          },
+          "changes": {
+            "evidence_updates": 86432,
+            "plastic_link_changes": 4393,
+            "representation_mutations": 0,
+            "width_promotions": 0,
+            "topology_changes": 0
+          },
+          "model_bytes": 66608,
+          "global_width_bits": null,
+          "train_ns": 6596553,
+          "holdout_ns": 114700
+        },
+        {
+          "task": "opposed_links_with_exceptions",
+          "model": "frozen_identity",
+          "validation_curve": [
+            [
+              1,
+              {
+                "seen_correct": 1799,
+                "seen_total": 3584,
+                "novel_correct": 249,
+                "novel_total": 512
+              }
+            ],
+            [
+              2,
+              {
+                "seen_correct": 1799,
+                "seen_total": 3584,
+                "novel_correct": 249,
+                "novel_total": 512
+              }
+            ],
+            [
+              4,
+              {
+                "seen_correct": 1799,
+                "seen_total": 3584,
+                "novel_correct": 249,
+                "novel_total": 512
+              }
+            ],
+            [
+              8,
+              {
+                "seen_correct": 1799,
+                "seen_total": 3584,
+                "novel_correct": 249,
+                "novel_total": 512
+              }
+            ],
+            [
+              16,
+              {
+                "seen_correct": 1799,
+                "seen_total": 3584,
+                "novel_correct": 249,
+                "novel_total": 512
+              }
+            ]
+          ],
+          "holdout": {
+            "seen_correct": 1799,
+            "seen_total": 3584,
+            "novel_correct": 249,
+            "novel_total": 512
+          },
+          "changes": {
+            "evidence_updates": 0,
+            "plastic_link_changes": 0,
+            "representation_mutations": 0,
+            "width_promotions": 0,
+            "topology_changes": 0
+          },
+          "model_bytes": 0,
+          "global_width_bits": null,
+          "train_ns": 383,
+          "holdout_ns": 5577
+        },
+        {
+          "task": "opposed_links_with_exceptions",
+          "model": "historical_synaptic_i16",
+          "validation_curve": [
+            [
+              1,
+              {
+                "seen_correct": 1799,
+                "seen_total": 3584,
+                "novel_correct": 249,
+                "novel_total": 512
+              }
+            ],
+            [
+              2,
+              {
+                "seen_correct": 3207,
+                "seen_total": 3584,
+                "novel_correct": 249,
+                "novel_total": 512
+              }
+            ],
+            [
+              4,
+              {
+                "seen_correct": 3501,
+                "seen_total": 3584,
+                "novel_correct": 249,
+                "novel_total": 512
+              }
+            ],
+            [
+              8,
+              {
+                "seen_correct": 3577,
+                "seen_total": 3584,
+                "novel_correct": 249,
+                "novel_total": 512
+              }
+            ],
+            [
+              16,
+              {
+                "seen_correct": 3584,
+                "seen_total": 3584,
+                "novel_correct": 249,
+                "novel_total": 512
+              }
+            ]
+          ],
+          "holdout": {
+            "seen_correct": 3584,
+            "seen_total": 3584,
+            "novel_correct": 249,
+            "novel_total": 512
+          },
+          "changes": {
+            "evidence_updates": 57344,
+            "plastic_link_changes": 3619,
+            "representation_mutations": 0,
+            "width_promotions": 0,
+            "topology_changes": 0
+          },
+          "model_bytes": 9792,
+          "global_width_bits": null,
+          "train_ns": 26606195,
+          "holdout_ns": 21204
+        },
+        {
+          "task": "opposed_links_with_exceptions",
+          "model": "global_saturating_i16",
+          "validation_curve": [
+            [
+              1,
+              {
+                "seen_correct": 1799,
+                "seen_total": 3584,
+                "novel_correct": 249,
+                "novel_total": 512
+              }
+            ],
+            [
+              2,
+              {
+                "seen_correct": 1799,
+                "seen_total": 3584,
+                "novel_correct": 249,
+                "novel_total": 512
+              }
+            ],
+            [
+              4,
+              {
+                "seen_correct": 1799,
+                "seen_total": 3584,
+                "novel_correct": 249,
+                "novel_total": 512
+              }
+            ],
+            [
+              8,
+              {
+                "seen_correct": 1799,
+                "seen_total": 3584,
+                "novel_correct": 249,
+                "novel_total": 512
+              }
+            ],
+            [
+              16,
+              {
+                "seen_correct": 1799,
+                "seen_total": 3584,
+                "novel_correct": 249,
+                "novel_total": 512
+              }
+            ]
+          ],
+          "holdout": {
+            "seen_correct": 1799,
+            "seen_total": 3584,
+            "novel_correct": 249,
+            "novel_total": 512
+          },
+          "changes": {
+            "evidence_updates": 57344,
+            "plastic_link_changes": 454,
+            "representation_mutations": 0,
+            "width_promotions": 0,
+            "topology_changes": 0
+          },
+          "model_bytes": 26,
+          "global_width_bits": 16,
+          "train_ns": 445510,
+          "holdout_ns": 12261
+        },
+        {
+          "task": "opposed_links_with_exceptions",
+          "model": "global_adaptive_i16_i32_i64",
+          "validation_curve": [
+            [
+              1,
+              {
+                "seen_correct": 1799,
+                "seen_total": 3584,
+                "novel_correct": 249,
+                "novel_total": 512
+              }
+            ],
+            [
+              2,
+              {
+                "seen_correct": 1799,
+                "seen_total": 3584,
+                "novel_correct": 249,
+                "novel_total": 512
+              }
+            ],
+            [
+              4,
+              {
+                "seen_correct": 1799,
+                "seen_total": 3584,
+                "novel_correct": 249,
+                "novel_total": 512
+              }
+            ],
+            [
+              8,
+              {
+                "seen_correct": 1799,
+                "seen_total": 3584,
+                "novel_correct": 249,
+                "novel_total": 512
+              }
+            ],
+            [
+              16,
+              {
+                "seen_correct": 1799,
+                "seen_total": 3584,
+                "novel_correct": 249,
+                "novel_total": 512
+              }
+            ]
+          ],
+          "holdout": {
+            "seen_correct": 1799,
+            "seen_total": 3584,
+            "novel_correct": 249,
+            "novel_total": 512
+          },
+          "changes": {
+            "evidence_updates": 57344,
+            "plastic_link_changes": 454,
+            "representation_mutations": 0,
+            "width_promotions": 0,
+            "topology_changes": 0
+          },
+          "model_bytes": 26,
+          "global_width_bits": 16,
+          "train_ns": 356647,
+          "holdout_ns": 28284
+        },
+        {
+          "task": "opposed_links_with_exceptions",
+          "model": "link_only",
+          "validation_curve": [
+            [
+              1,
+              {
+                "seen_correct": 3076,
+                "seen_total": 3584,
+                "novel_correct": 454,
+                "novel_total": 512
+              }
+            ],
+            [
+              2,
+              {
+                "seen_correct": 3111,
+                "seen_total": 3584,
+                "novel_correct": 461,
+                "novel_total": 512
+              }
+            ],
+            [
+              4,
+              {
+                "seen_correct": 3121,
+                "seen_total": 3584,
+                "novel_correct": 463,
+                "novel_total": 512
+              }
+            ],
+            [
+              8,
+              {
+                "seen_correct": 3121,
+                "seen_total": 3584,
+                "novel_correct": 463,
+                "novel_total": 512
+              }
+            ],
+            [
+              16,
+              {
+                "seen_correct": 3121,
+                "seen_total": 3584,
+                "novel_correct": 463,
+                "novel_total": 512
+              }
+            ]
+          ],
+          "holdout": {
+            "seen_correct": 3121,
+            "seen_total": 3584,
+            "novel_correct": 463,
+            "novel_total": 512
+          },
+          "changes": {
+            "evidence_updates": 57344,
+            "plastic_link_changes": 516,
+            "representation_mutations": 0,
+            "width_promotions": 0,
+            "topology_changes": 0
+          },
+          "model_bytes": 1072,
+          "global_width_bits": null,
+          "train_ns": 264310,
+          "holdout_ns": 8895
+        },
+        {
+          "task": "opposed_links_with_exceptions",
+          "model": "link_local_bit_mutation",
+          "validation_curve": [
+            [
+              1,
+              {
+                "seen_correct": 3118,
+                "seen_total": 3584,
+                "novel_correct": 454,
+                "novel_total": 512
+              }
+            ],
+            [
+              2,
+              {
+                "seen_correct": 3210,
+                "seen_total": 3584,
+                "novel_correct": 461,
+                "novel_total": 512
+              }
+            ],
+            [
+              4,
+              {
+                "seen_correct": 3260,
+                "seen_total": 3584,
+                "novel_correct": 463,
+                "novel_total": 512
+              }
+            ],
+            [
+              8,
+              {
+                "seen_correct": 3243,
+                "seen_total": 3584,
+                "novel_correct": 463,
+                "novel_total": 512
+              }
+            ],
+            [
+              16,
+              {
+                "seen_correct": 3210,
+                "seen_total": 3584,
+                "novel_correct": 463,
+                "novel_total": 512
+              }
+            ]
+          ],
+          "holdout": {
+            "seen_correct": 3210,
+            "seen_total": 3584,
+            "novel_correct": 463,
+            "novel_total": 512
+          },
+          "changes": {
+            "evidence_updates": 57344,
+            "plastic_link_changes": 516,
+            "representation_mutations": 10413,
+            "width_promotions": 0,
+            "topology_changes": 0
+          },
+          "model_bytes": 1584,
+          "global_width_bits": null,
+          "train_ns": 492583,
+          "holdout_ns": 9837
+        },
+        {
+          "task": "opposed_links_with_exceptions",
+          "model": "link_sparse_conflict_evidence",
+          "validation_curve": [
+            [
+              1,
+              {
+                "seen_correct": 3076,
+                "seen_total": 3584,
+                "novel_correct": 454,
+                "novel_total": 512
+              }
+            ],
+            [
+              2,
+              {
+                "seen_correct": 3230,
+                "seen_total": 3584,
+                "novel_correct": 461,
+                "novel_total": 512
+              }
+            ],
+            [
+              4,
+              {
+                "seen_correct": 3494,
+                "seen_total": 3584,
+                "novel_correct": 463,
+                "novel_total": 512
+              }
+            ],
+            [
+              8,
+              {
+                "seen_correct": 3547,
+                "seen_total": 3584,
+                "novel_correct": 463,
+                "novel_total": 512
+              }
+            ],
+            [
+              16,
+              {
+                "seen_correct": 3567,
+                "seen_total": 3584,
+                "novel_correct": 463,
+                "novel_total": 512
+              }
+            ]
+          ],
+          "holdout": {
+            "seen_correct": 3567,
+            "seen_total": 3584,
+            "novel_correct": 463,
+            "novel_total": 512
+          },
+          "changes": {
+            "evidence_updates": 88592,
+            "plastic_link_changes": 4286,
+            "representation_mutations": 0,
+            "width_promotions": 0,
+            "topology_changes": 0
+          },
+          "model_bytes": 66608,
+          "global_width_bits": null,
+          "train_ns": 6904407,
+          "holdout_ns": 111111
+        }
+      ]
+    },
+    {
+      "seed": 29,
+      "lanes": 4096,
+      "lanes_per_link": 8,
+      "epochs": 16,
+      "examples_per_epoch": 3584,
+      "noise_per_mille": 100,
+      "trials": [
+        {
+          "task": "shared_polarity",
+          "model": "frozen_identity",
+          "validation_curve": [
+            [
+              1,
+              {
+                "seen_correct": 0,
+                "seen_total": 3584,
+                "novel_correct": 0,
+                "novel_total": 512
+              }
+            ],
+            [
+              2,
+              {
+                "seen_correct": 0,
+                "seen_total": 3584,
+                "novel_correct": 0,
+                "novel_total": 512
+              }
+            ],
+            [
+              4,
+              {
+                "seen_correct": 0,
+                "seen_total": 3584,
+                "novel_correct": 0,
+                "novel_total": 512
+              }
+            ],
+            [
+              8,
+              {
+                "seen_correct": 0,
+                "seen_total": 3584,
+                "novel_correct": 0,
+                "novel_total": 512
+              }
+            ],
+            [
+              16,
+              {
+                "seen_correct": 0,
+                "seen_total": 3584,
+                "novel_correct": 0,
+                "novel_total": 512
+              }
+            ]
+          ],
+          "holdout": {
+            "seen_correct": 0,
+            "seen_total": 3584,
+            "novel_correct": 0,
+            "novel_total": 512
+          },
+          "changes": {
+            "evidence_updates": 0,
+            "plastic_link_changes": 0,
+            "representation_mutations": 0,
+            "width_promotions": 0,
+            "topology_changes": 0
+          },
+          "model_bytes": 0,
+          "global_width_bits": null,
+          "train_ns": 324,
+          "holdout_ns": 23429
+        },
+        {
+          "task": "shared_polarity",
+          "model": "historical_synaptic_i16",
+          "validation_curve": [
+            [
+              1,
+              {
+                "seen_correct": 0,
+                "seen_total": 3584,
+                "novel_correct": 0,
+                "novel_total": 512
+              }
+            ],
+            [
+              2,
+              {
+                "seen_correct": 2903,
+                "seen_total": 3584,
+                "novel_correct": 0,
+                "novel_total": 512
+              }
+            ],
+            [
+              4,
+              {
+                "seen_correct": 3413,
+                "seen_total": 3584,
+                "novel_correct": 0,
+                "novel_total": 512
+              }
+            ],
+            [
+              8,
+              {
+                "seen_correct": 3572,
+                "seen_total": 3584,
+                "novel_correct": 0,
+                "novel_total": 512
+              }
+            ],
+            [
+              16,
+              {
+                "seen_correct": 3584,
+                "seen_total": 3584,
+                "novel_correct": 0,
+                "novel_total": 512
+              }
+            ]
+          ],
+          "holdout": {
+            "seen_correct": 3584,
+            "seen_total": 3584,
+            "novel_correct": 0,
+            "novel_total": 512
+          },
+          "changes": {
+            "evidence_updates": 57344,
+            "plastic_link_changes": 3635,
+            "representation_mutations": 0,
+            "width_promotions": 0,
+            "topology_changes": 0
+          },
+          "model_bytes": 9792,
+          "global_width_bits": null,
+          "train_ns": 15481715,
+          "holdout_ns": 21086
+        },
+        {
+          "task": "shared_polarity",
+          "model": "global_saturating_i16",
+          "validation_curve": [
+            [
+              1,
+              {
+                "seen_correct": 3584,
+                "seen_total": 3584,
+                "novel_correct": 512,
+                "novel_total": 512
+              }
+            ],
+            [
+              2,
+              {
+                "seen_correct": 3584,
+                "seen_total": 3584,
+                "novel_correct": 512,
+                "novel_total": 512
+              }
+            ],
+            [
+              4,
+              {
+                "seen_correct": 3584,
+                "seen_total": 3584,
+                "novel_correct": 512,
+                "novel_total": 512
+              }
+            ],
+            [
+              8,
+              {
+                "seen_correct": 3584,
+                "seen_total": 3584,
+                "novel_correct": 512,
+                "novel_total": 512
+              }
+            ],
+            [
+              16,
+              {
+                "seen_correct": 3584,
+                "seen_total": 3584,
+                "novel_correct": 512,
+                "novel_total": 512
+              }
+            ]
+          ],
+          "holdout": {
+            "seen_correct": 3584,
+            "seen_total": 3584,
+            "novel_correct": 512,
+            "novel_total": 512
+          },
+          "changes": {
+            "evidence_updates": 44433,
+            "plastic_link_changes": 1,
+            "representation_mutations": 0,
+            "width_promotions": 0,
+            "topology_changes": 0
+          },
+          "model_bytes": 26,
+          "global_width_bits": 16,
+          "train_ns": 447378,
+          "holdout_ns": 13644
+        },
+        {
+          "task": "shared_polarity",
+          "model": "global_adaptive_i16_i32_i64",
+          "validation_curve": [
+            [
+              1,
+              {
+                "seen_correct": 3584,
+                "seen_total": 3584,
+                "novel_correct": 512,
+                "novel_total": 512
+              }
+            ],
+            [
+              2,
+              {
+                "seen_correct": 3584,
+                "seen_total": 3584,
+                "novel_correct": 512,
+                "novel_total": 512
+              }
+            ],
+            [
+              4,
+              {
+                "seen_correct": 3584,
+                "seen_total": 3584,
+                "novel_correct": 512,
+                "novel_total": 512
+              }
+            ],
+            [
+              8,
+              {
+                "seen_correct": 3584,
+                "seen_total": 3584,
+                "novel_correct": 512,
+                "novel_total": 512
+              }
+            ],
+            [
+              16,
+              {
+                "seen_correct": 3584,
+                "seen_total": 3584,
+                "novel_correct": 512,
+                "novel_total": 512
+              }
+            ]
+          ],
+          "holdout": {
+            "seen_correct": 3584,
+            "seen_total": 3584,
+            "novel_correct": 512,
+            "novel_total": 512
+          },
+          "changes": {
+            "evidence_updates": 57344,
+            "plastic_link_changes": 1,
+            "representation_mutations": 0,
+            "width_promotions": 1,
+            "topology_changes": 0
+          },
+          "model_bytes": 28,
+          "global_width_bits": 32,
+          "train_ns": 4366731,
+          "holdout_ns": 11617
+        },
+        {
+          "task": "shared_polarity",
+          "model": "link_only",
+          "validation_curve": [
+            [
+              1,
+              {
+                "seen_correct": 3584,
+                "seen_total": 3584,
+                "novel_correct": 512,
+                "novel_total": 512
+              }
+            ],
+            [
+              2,
+              {
+                "seen_correct": 3584,
+                "seen_total": 3584,
+                "novel_correct": 512,
+                "novel_total": 512
+              }
+            ],
+            [
+              4,
+              {
+                "seen_correct": 3584,
+                "seen_total": 3584,
+                "novel_correct": 512,
+                "novel_total": 512
+              }
+            ],
+            [
+              8,
+              {
+                "seen_correct": 3584,
+                "seen_total": 3584,
+                "novel_correct": 512,
+                "novel_total": 512
+              }
+            ],
+            [
+              16,
+              {
+                "seen_correct": 3584,
+                "seen_total": 3584,
+                "novel_correct": 512,
+                "novel_total": 512
+              }
+            ]
+          ],
+          "holdout": {
+            "seen_correct": 3584,
+            "seen_total": 3584,
+            "novel_correct": 512,
+            "novel_total": 512
+          },
+          "changes": {
+            "evidence_updates": 57344,
+            "plastic_link_changes": 656,
+            "representation_mutations": 0,
+            "width_promotions": 0,
+            "topology_changes": 0
+          },
+          "model_bytes": 1072,
+          "global_width_bits": null,
+          "train_ns": 281213,
+          "holdout_ns": 9709
+        },
+        {
+          "task": "shared_polarity",
+          "model": "link_local_bit_mutation",
+          "validation_curve": [
+            [
+              1,
+              {
+                "seen_correct": 3274,
+                "seen_total": 3584,
+                "novel_correct": 512,
+                "novel_total": 512
+              }
+            ],
+            [
+              2,
+              {
+                "seen_correct": 3244,
+                "seen_total": 3584,
+                "novel_correct": 512,
+                "novel_total": 512
+              }
+            ],
+            [
+              4,
+              {
+                "seen_correct": 3223,
+                "seen_total": 3584,
+                "novel_correct": 512,
+                "novel_total": 512
+              }
+            ],
+            [
+              8,
+              {
+                "seen_correct": 3205,
+                "seen_total": 3584,
+                "novel_correct": 512,
+                "novel_total": 512
+              }
+            ],
+            [
+              16,
+              {
+                "seen_correct": 3209,
+                "seen_total": 3584,
+                "novel_correct": 512,
+                "novel_total": 512
+              }
+            ]
+          ],
+          "holdout": {
+            "seen_correct": 3209,
+            "seen_total": 3584,
+            "novel_correct": 512,
+            "novel_total": 512
+          },
+          "changes": {
+            "evidence_updates": 57344,
+            "plastic_link_changes": 656,
+            "representation_mutations": 10029,
+            "width_promotions": 0,
+            "topology_changes": 0
+          },
+          "model_bytes": 1584,
+          "global_width_bits": null,
+          "train_ns": 619093,
+          "holdout_ns": 10788
+        },
+        {
+          "task": "shared_polarity",
+          "model": "link_sparse_conflict_evidence",
+          "validation_curve": [
+            [
+              1,
+              {
+                "seen_correct": 3584,
+                "seen_total": 3584,
+                "novel_correct": 512,
+                "novel_total": 512
+              }
+            ],
+            [
+              2,
+              {
+                "seen_correct": 3571,
+                "seen_total": 3584,
+                "novel_correct": 512,
+                "novel_total": 512
+              }
+            ],
+            [
+              4,
+              {
+                "seen_correct": 3551,
+                "seen_total": 3584,
+                "novel_correct": 512,
+                "novel_total": 512
+              }
+            ],
+            [
+              8,
+              {
+                "seen_correct": 3550,
+                "seen_total": 3584,
+                "novel_correct": 512,
+                "novel_total": 512
+              }
+            ],
+            [
+              16,
+              {
+                "seen_correct": 3569,
+                "seen_total": 3584,
+                "novel_correct": 512,
+                "novel_total": 512
+              }
+            ]
+          ],
+          "holdout": {
+            "seen_correct": 3569,
+            "seen_total": 3584,
+            "novel_correct": 512,
+            "novel_total": 512
+          },
+          "changes": {
+            "evidence_updates": 86476,
+            "plastic_link_changes": 4446,
+            "representation_mutations": 0,
+            "width_promotions": 0,
+            "topology_changes": 0
+          },
+          "model_bytes": 66608,
+          "global_width_bits": null,
+          "train_ns": 6651317,
+          "holdout_ns": 114189
+        },
+        {
+          "task": "opposed_links_with_exceptions",
+          "model": "frozen_identity",
+          "validation_curve": [
+            [
+              1,
+              {
+                "seen_correct": 1792,
+                "seen_total": 3584,
+                "novel_correct": 256,
+                "novel_total": 512
+              }
+            ],
+            [
+              2,
+              {
+                "seen_correct": 1792,
+                "seen_total": 3584,
+                "novel_correct": 256,
+                "novel_total": 512
+              }
+            ],
+            [
+              4,
+              {
+                "seen_correct": 1792,
+                "seen_total": 3584,
+                "novel_correct": 256,
+                "novel_total": 512
+              }
+            ],
+            [
+              8,
+              {
+                "seen_correct": 1792,
+                "seen_total": 3584,
+                "novel_correct": 256,
+                "novel_total": 512
+              }
+            ],
+            [
+              16,
+              {
+                "seen_correct": 1792,
+                "seen_total": 3584,
+                "novel_correct": 256,
+                "novel_total": 512
+              }
+            ]
+          ],
+          "holdout": {
+            "seen_correct": 1792,
+            "seen_total": 3584,
+            "novel_correct": 256,
+            "novel_total": 512
+          },
+          "changes": {
+            "evidence_updates": 0,
+            "plastic_link_changes": 0,
+            "representation_mutations": 0,
+            "width_promotions": 0,
+            "topology_changes": 0
+          },
+          "model_bytes": 0,
+          "global_width_bits": null,
+          "train_ns": 328,
+          "holdout_ns": 32116
+        },
+        {
+          "task": "opposed_links_with_exceptions",
+          "model": "historical_synaptic_i16",
+          "validation_curve": [
+            [
+              1,
+              {
+                "seen_correct": 1792,
+                "seen_total": 3584,
+                "novel_correct": 256,
+                "novel_total": 512
+              }
+            ],
+            [
+              2,
+              {
+                "seen_correct": 3229,
+                "seen_total": 3584,
+                "novel_correct": 256,
+                "novel_total": 512
+              }
+            ],
+            [
+              4,
+              {
+                "seen_correct": 3475,
+                "seen_total": 3584,
+                "novel_correct": 256,
+                "novel_total": 512
+              }
+            ],
+            [
+              8,
+              {
+                "seen_correct": 3573,
+                "seen_total": 3584,
+                "novel_correct": 256,
+                "novel_total": 512
+              }
+            ],
+            [
+              16,
+              {
+                "seen_correct": 3584,
+                "seen_total": 3584,
+                "novel_correct": 256,
+                "novel_total": 512
+              }
+            ]
+          ],
+          "holdout": {
+            "seen_correct": 3584,
+            "seen_total": 3584,
+            "novel_correct": 256,
+            "novel_total": 512
+          },
+          "changes": {
+            "evidence_updates": 57344,
+            "plastic_link_changes": 3635,
+            "representation_mutations": 0,
+            "width_promotions": 0,
+            "topology_changes": 0
+          },
+          "model_bytes": 9792,
+          "global_width_bits": null,
+          "train_ns": 14604567,
+          "holdout_ns": 21282
+        },
+        {
+          "task": "opposed_links_with_exceptions",
+          "model": "global_saturating_i16",
+          "validation_curve": [
+            [
+              1,
+              {
+                "seen_correct": 1792,
+                "seen_total": 3584,
+                "novel_correct": 256,
+                "novel_total": 512
+              }
+            ],
+            [
+              2,
+              {
+                "seen_correct": 1792,
+                "seen_total": 3584,
+                "novel_correct": 256,
+                "novel_total": 512
+              }
+            ],
+            [
+              4,
+              {
+                "seen_correct": 1792,
+                "seen_total": 3584,
+                "novel_correct": 256,
+                "novel_total": 512
+              }
+            ],
+            [
+              8,
+              {
+                "seen_correct": 1792,
+                "seen_total": 3584,
+                "novel_correct": 256,
+                "novel_total": 512
+              }
+            ],
+            [
+              16,
+              {
+                "seen_correct": 1792,
+                "seen_total": 3584,
+                "novel_correct": 256,
+                "novel_total": 512
+              }
+            ]
+          ],
+          "holdout": {
+            "seen_correct": 1792,
+            "seen_total": 3584,
+            "novel_correct": 256,
+            "novel_total": 512
+          },
+          "changes": {
+            "evidence_updates": 57344,
+            "plastic_link_changes": 819,
+            "representation_mutations": 0,
+            "width_promotions": 0,
+            "topology_changes": 0
+          },
+          "model_bytes": 26,
+          "global_width_bits": 16,
+          "train_ns": 405246,
+          "holdout_ns": 16091
+        },
+        {
+          "task": "opposed_links_with_exceptions",
+          "model": "global_adaptive_i16_i32_i64",
+          "validation_curve": [
+            [
+              1,
+              {
+                "seen_correct": 1792,
+                "seen_total": 3584,
+                "novel_correct": 256,
+                "novel_total": 512
+              }
+            ],
+            [
+              2,
+              {
+                "seen_correct": 1792,
+                "seen_total": 3584,
+                "novel_correct": 256,
+                "novel_total": 512
+              }
+            ],
+            [
+              4,
+              {
+                "seen_correct": 1792,
+                "seen_total": 3584,
+                "novel_correct": 256,
+                "novel_total": 512
+              }
+            ],
+            [
+              8,
+              {
+                "seen_correct": 1792,
+                "seen_total": 3584,
+                "novel_correct": 256,
+                "novel_total": 512
+              }
+            ],
+            [
+              16,
+              {
+                "seen_correct": 1792,
+                "seen_total": 3584,
+                "novel_correct": 256,
+                "novel_total": 512
+              }
+            ]
+          ],
+          "holdout": {
+            "seen_correct": 1792,
+            "seen_total": 3584,
+            "novel_correct": 256,
+            "novel_total": 512
+          },
+          "changes": {
+            "evidence_updates": 57344,
+            "plastic_link_changes": 819,
+            "representation_mutations": 0,
+            "width_promotions": 0,
+            "topology_changes": 0
+          },
+          "model_bytes": 26,
+          "global_width_bits": 16,
+          "train_ns": 893841,
+          "holdout_ns": 10368
+        },
+        {
+          "task": "opposed_links_with_exceptions",
+          "model": "link_only",
+          "validation_curve": [
+            [
+              1,
+              {
+                "seen_correct": 3120,
+                "seen_total": 3584,
+                "novel_correct": 440,
+                "novel_total": 512
+              }
+            ],
+            [
+              2,
+              {
+                "seen_correct": 3135,
+                "seen_total": 3584,
+                "novel_correct": 443,
+                "novel_total": 512
+              }
+            ],
+            [
+              4,
+              {
+                "seen_correct": 3140,
+                "seen_total": 3584,
+                "novel_correct": 444,
+                "novel_total": 512
+              }
+            ],
+            [
+              8,
+              {
+                "seen_correct": 3140,
+                "seen_total": 3584,
+                "novel_correct": 444,
+                "novel_total": 512
+              }
+            ],
+            [
+              16,
+              {
+                "seen_correct": 3140,
+                "seen_total": 3584,
+                "novel_correct": 444,
+                "novel_total": 512
+              }
+            ]
+          ],
+          "holdout": {
+            "seen_correct": 3140,
+            "seen_total": 3584,
+            "novel_correct": 444,
+            "novel_total": 512
+          },
+          "changes": {
+            "evidence_updates": 57344,
+            "plastic_link_changes": 610,
+            "representation_mutations": 0,
+            "width_promotions": 0,
+            "topology_changes": 0
+          },
+          "model_bytes": 1072,
+          "global_width_bits": null,
+          "train_ns": 549662,
+          "holdout_ns": 9090
+        },
+        {
+          "task": "opposed_links_with_exceptions",
+          "model": "link_local_bit_mutation",
+          "validation_curve": [
+            [
+              1,
+              {
+                "seen_correct": 3114,
+                "seen_total": 3584,
+                "novel_correct": 440,
+                "novel_total": 512
+              }
+            ],
+            [
+              2,
+              {
+                "seen_correct": 3236,
+                "seen_total": 3584,
+                "novel_correct": 443,
+                "novel_total": 512
+              }
+            ],
+            [
+              4,
+              {
+                "seen_correct": 3223,
+                "seen_total": 3584,
+                "novel_correct": 444,
+                "novel_total": 512
+              }
+            ],
+            [
+              8,
+              {
+                "seen_correct": 3205,
+                "seen_total": 3584,
+                "novel_correct": 444,
+                "novel_total": 512
+              }
+            ],
+            [
+              16,
+              {
+                "seen_correct": 3209,
+                "seen_total": 3584,
+                "novel_correct": 444,
+                "novel_total": 512
+              }
+            ]
+          ],
+          "holdout": {
+            "seen_correct": 3209,
+            "seen_total": 3584,
+            "novel_correct": 444,
+            "novel_total": 512
+          },
+          "changes": {
+            "evidence_updates": 57344,
+            "plastic_link_changes": 610,
+            "representation_mutations": 10443,
+            "width_promotions": 0,
+            "topology_changes": 0
+          },
+          "model_bytes": 1584,
+          "global_width_bits": null,
+          "train_ns": 616380,
+          "holdout_ns": 9946
+        },
+        {
+          "task": "opposed_links_with_exceptions",
+          "model": "link_sparse_conflict_evidence",
+          "validation_curve": [
+            [
+              1,
+              {
+                "seen_correct": 3120,
+                "seen_total": 3584,
+                "novel_correct": 440,
+                "novel_total": 512
+              }
+            ],
+            [
+              2,
+              {
+                "seen_correct": 3232,
+                "seen_total": 3584,
+                "novel_correct": 443,
+                "novel_total": 512
+              }
+            ],
+            [
+              4,
+              {
+                "seen_correct": 3499,
+                "seen_total": 3584,
+                "novel_correct": 444,
+                "novel_total": 512
+              }
+            ],
+            [
+              8,
+              {
+                "seen_correct": 3547,
+                "seen_total": 3584,
+                "novel_correct": 444,
+                "novel_total": 512
+              }
+            ],
+            [
+              16,
+              {
+                "seen_correct": 3569,
+                "seen_total": 3584,
+                "novel_correct": 444,
+                "novel_total": 512
+              }
+            ]
+          ],
+          "holdout": {
+            "seen_correct": 3569,
+            "seen_total": 3584,
+            "novel_correct": 444,
+            "novel_total": 512
+          },
+          "changes": {
+            "evidence_updates": 88788,
+            "plastic_link_changes": 4487,
+            "representation_mutations": 0,
+            "width_promotions": 0,
+            "topology_changes": 0
+          },
+          "model_bytes": 66608,
+          "global_width_bits": null,
+          "train_ns": 7147904,
+          "holdout_ns": 111793
+        }
+      ]
+    },
+    {
+      "seed": 47,
+      "lanes": 4096,
+      "lanes_per_link": 8,
+      "epochs": 16,
+      "examples_per_epoch": 3584,
+      "noise_per_mille": 100,
+      "trials": [
+        {
+          "task": "shared_polarity",
+          "model": "frozen_identity",
+          "validation_curve": [
+            [
+              1,
+              {
+                "seen_correct": 0,
+                "seen_total": 3584,
+                "novel_correct": 0,
+                "novel_total": 512
+              }
+            ],
+            [
+              2,
+              {
+                "seen_correct": 0,
+                "seen_total": 3584,
+                "novel_correct": 0,
+                "novel_total": 512
+              }
+            ],
+            [
+              4,
+              {
+                "seen_correct": 0,
+                "seen_total": 3584,
+                "novel_correct": 0,
+                "novel_total": 512
+              }
+            ],
+            [
+              8,
+              {
+                "seen_correct": 0,
+                "seen_total": 3584,
+                "novel_correct": 0,
+                "novel_total": 512
+              }
+            ],
+            [
+              16,
+              {
+                "seen_correct": 0,
+                "seen_total": 3584,
+                "novel_correct": 0,
+                "novel_total": 512
+              }
+            ]
+          ],
+          "holdout": {
+            "seen_correct": 0,
+            "seen_total": 3584,
+            "novel_correct": 0,
+            "novel_total": 512
+          },
+          "changes": {
+            "evidence_updates": 0,
+            "plastic_link_changes": 0,
+            "representation_mutations": 0,
+            "width_promotions": 0,
+            "topology_changes": 0
+          },
+          "model_bytes": 0,
+          "global_width_bits": null,
+          "train_ns": 341,
+          "holdout_ns": 23790
+        },
+        {
+          "task": "shared_polarity",
+          "model": "historical_synaptic_i16",
+          "validation_curve": [
+            [
+              1,
+              {
+                "seen_correct": 0,
+                "seen_total": 3584,
+                "novel_correct": 0,
+                "novel_total": 512
+              }
+            ],
+            [
+              2,
+              {
+                "seen_correct": 2942,
+                "seen_total": 3584,
+                "novel_correct": 0,
+                "novel_total": 512
+              }
+            ],
+            [
+              4,
+              {
+                "seen_correct": 3416,
+                "seen_total": 3584,
+                "novel_correct": 0,
+                "novel_total": 512
+              }
+            ],
+            [
+              8,
+              {
+                "seen_correct": 3576,
+                "seen_total": 3584,
+                "novel_correct": 0,
+                "novel_total": 512
+              }
+            ],
+            [
+              16,
+              {
+                "seen_correct": 3584,
+                "seen_total": 3584,
+                "novel_correct": 0,
+                "novel_total": 512
+              }
+            ]
+          ],
+          "holdout": {
+            "seen_correct": 3584,
+            "seen_total": 3584,
+            "novel_correct": 0,
+            "novel_total": 512
+          },
+          "changes": {
+            "evidence_updates": 57344,
+            "plastic_link_changes": 3632,
+            "representation_mutations": 0,
+            "width_promotions": 0,
+            "topology_changes": 0
+          },
+          "model_bytes": 9792,
+          "global_width_bits": null,
+          "train_ns": 22817186,
+          "holdout_ns": 24393
+        },
+        {
+          "task": "shared_polarity",
+          "model": "global_saturating_i16",
+          "validation_curve": [
+            [
+              1,
+              {
+                "seen_correct": 3584,
+                "seen_total": 3584,
+                "novel_correct": 512,
+                "novel_total": 512
+              }
+            ],
+            [
+              2,
+              {
+                "seen_correct": 3584,
+                "seen_total": 3584,
+                "novel_correct": 512,
+                "novel_total": 512
+              }
+            ],
+            [
+              4,
+              {
+                "seen_correct": 3584,
+                "seen_total": 3584,
+                "novel_correct": 512,
+                "novel_total": 512
+              }
+            ],
+            [
+              8,
+              {
+                "seen_correct": 3584,
+                "seen_total": 3584,
+                "novel_correct": 512,
+                "novel_total": 512
+              }
+            ],
+            [
+              16,
+              {
+                "seen_correct": 3584,
+                "seen_total": 3584,
+                "novel_correct": 512,
+                "novel_total": 512
+              }
+            ]
+          ],
+          "holdout": {
+            "seen_correct": 3584,
+            "seen_total": 3584,
+            "novel_correct": 512,
+            "novel_total": 512
+          },
+          "changes": {
+            "evidence_updates": 44059,
+            "plastic_link_changes": 1,
+            "representation_mutations": 0,
+            "width_promotions": 0,
+            "topology_changes": 0
+          },
+          "model_bytes": 26,
+          "global_width_bits": 16,
+          "train_ns": 396649,
+          "holdout_ns": 10174
+        },
+        {
+          "task": "shared_polarity",
+          "model": "global_adaptive_i16_i32_i64",
+          "validation_curve": [
+            [
+              1,
+              {
+                "seen_correct": 3584,
+                "seen_total": 3584,
+                "novel_correct": 512,
+                "novel_total": 512
+              }
+            ],
+            [
+              2,
+              {
+                "seen_correct": 3584,
+                "seen_total": 3584,
+                "novel_correct": 512,
+                "novel_total": 512
+              }
+            ],
+            [
+              4,
+              {
+                "seen_correct": 3584,
+                "seen_total": 3584,
+                "novel_correct": 512,
+                "novel_total": 512
+              }
+            ],
+            [
+              8,
+              {
+                "seen_correct": 3584,
+                "seen_total": 3584,
+                "novel_correct": 512,
+                "novel_total": 512
+              }
+            ],
+            [
+              16,
+              {
+                "seen_correct": 3584,
+                "seen_total": 3584,
+                "novel_correct": 512,
+                "novel_total": 512
+              }
+            ]
+          ],
+          "holdout": {
+            "seen_correct": 3584,
+            "seen_total": 3584,
+            "novel_correct": 512,
+            "novel_total": 512
+          },
+          "changes": {
+            "evidence_updates": 57344,
+            "plastic_link_changes": 1,
+            "representation_mutations": 0,
+            "width_promotions": 1,
+            "topology_changes": 0
+          },
+          "model_bytes": 28,
+          "global_width_bits": 32,
+          "train_ns": 320178,
+          "holdout_ns": 28278
+        },
+        {
+          "task": "shared_polarity",
+          "model": "link_only",
+          "validation_curve": [
+            [
+              1,
+              {
+                "seen_correct": 3570,
+                "seen_total": 3584,
+                "novel_correct": 510,
+                "novel_total": 512
+              }
+            ],
+            [
+              2,
+              {
+                "seen_correct": 3584,
+                "seen_total": 3584,
+                "novel_correct": 512,
+                "novel_total": 512
+              }
+            ],
+            [
+              4,
+              {
+                "seen_correct": 3584,
+                "seen_total": 3584,
+                "novel_correct": 512,
+                "novel_total": 512
+              }
+            ],
+            [
+              8,
+              {
+                "seen_correct": 3584,
+                "seen_total": 3584,
+                "novel_correct": 512,
+                "novel_total": 512
+              }
+            ],
+            [
+              16,
+              {
+                "seen_correct": 3584,
+                "seen_total": 3584,
+                "novel_correct": 512,
+                "novel_total": 512
+              }
+            ]
+          ],
+          "holdout": {
+            "seen_correct": 3584,
+            "seen_total": 3584,
+            "novel_correct": 512,
+            "novel_total": 512
+          },
+          "changes": {
+            "evidence_updates": 57344,
+            "plastic_link_changes": 640,
+            "representation_mutations": 0,
+            "width_promotions": 0,
+            "topology_changes": 0
+          },
+          "model_bytes": 1072,
+          "global_width_bits": null,
+          "train_ns": 295306,
+          "holdout_ns": 13056
+        },
+        {
+          "task": "shared_polarity",
+          "model": "link_local_bit_mutation",
+          "validation_curve": [
+            [
+              1,
+              {
+                "seen_correct": 3297,
+                "seen_total": 3584,
+                "novel_correct": 510,
+                "novel_total": 512
+              }
+            ],
+            [
+              2,
+              {
+                "seen_correct": 3247,
+                "seen_total": 3584,
+                "novel_correct": 512,
+                "novel_total": 512
+              }
+            ],
+            [
+              4,
+              {
+                "seen_correct": 3231,
+                "seen_total": 3584,
+                "novel_correct": 512,
+                "novel_total": 512
+              }
+            ],
+            [
+              8,
+              {
+                "seen_correct": 3259,
+                "seen_total": 3584,
+                "novel_correct": 512,
+                "novel_total": 512
+              }
+            ],
+            [
+              16,
+              {
+                "seen_correct": 3244,
+                "seen_total": 3584,
+                "novel_correct": 512,
+                "novel_total": 512
+              }
+            ]
+          ],
+          "holdout": {
+            "seen_correct": 3244,
+            "seen_total": 3584,
+            "novel_correct": 512,
+            "novel_total": 512
+          },
+          "changes": {
+            "evidence_updates": 57344,
+            "plastic_link_changes": 640,
+            "representation_mutations": 9740,
+            "width_promotions": 0,
+            "topology_changes": 0
+          },
+          "model_bytes": 1584,
+          "global_width_bits": null,
+          "train_ns": 562541,
+          "holdout_ns": 10297
+        },
+        {
+          "task": "shared_polarity",
+          "model": "link_sparse_conflict_evidence",
+          "validation_curve": [
+            [
+              1,
+              {
+                "seen_correct": 3570,
+                "seen_total": 3584,
+                "novel_correct": 510,
+                "novel_total": 512
+              }
+            ],
+            [
+              2,
+              {
+                "seen_correct": 3570,
+                "seen_total": 3584,
+                "novel_correct": 512,
+                "novel_total": 512
+              }
+            ],
+            [
+              4,
+              {
+                "seen_correct": 3534,
+                "seen_total": 3584,
+                "novel_correct": 512,
+                "novel_total": 512
+              }
+            ],
+            [
+              8,
+              {
+                "seen_correct": 3542,
+                "seen_total": 3584,
+                "novel_correct": 512,
+                "novel_total": 512
+              }
+            ],
+            [
+              16,
+              {
+                "seen_correct": 3569,
+                "seen_total": 3584,
+                "novel_correct": 512,
+                "novel_total": 512
+              }
+            ]
+          ],
+          "holdout": {
+            "seen_correct": 3569,
+            "seen_total": 3584,
+            "novel_correct": 512,
+            "novel_total": 512
+          },
+          "changes": {
+            "evidence_updates": 85962,
+            "plastic_link_changes": 4392,
+            "representation_mutations": 0,
+            "width_promotions": 0,
+            "topology_changes": 0
+          },
+          "model_bytes": 66608,
+          "global_width_bits": null,
+          "train_ns": 7072142,
+          "holdout_ns": 221485
+        },
+        {
+          "task": "opposed_links_with_exceptions",
+          "model": "frozen_identity",
+          "validation_curve": [
+            [
+              1,
+              {
+                "seen_correct": 1794,
+                "seen_total": 3584,
+                "novel_correct": 254,
+                "novel_total": 512
+              }
+            ],
+            [
+              2,
+              {
+                "seen_correct": 1794,
+                "seen_total": 3584,
+                "novel_correct": 254,
+                "novel_total": 512
+              }
+            ],
+            [
+              4,
+              {
+                "seen_correct": 1794,
+                "seen_total": 3584,
+                "novel_correct": 254,
+                "novel_total": 512
+              }
+            ],
+            [
+              8,
+              {
+                "seen_correct": 1794,
+                "seen_total": 3584,
+                "novel_correct": 254,
+                "novel_total": 512
+              }
+            ],
+            [
+              16,
+              {
+                "seen_correct": 1794,
+                "seen_total": 3584,
+                "novel_correct": 254,
+                "novel_total": 512
+              }
+            ]
+          ],
+          "holdout": {
+            "seen_correct": 1794,
+            "seen_total": 3584,
+            "novel_correct": 254,
+            "novel_total": 512
+          },
+          "changes": {
+            "evidence_updates": 0,
+            "plastic_link_changes": 0,
+            "representation_mutations": 0,
+            "width_promotions": 0,
+            "topology_changes": 0
+          },
+          "model_bytes": 0,
+          "global_width_bits": null,
+          "train_ns": 318,
+          "holdout_ns": 5585
+        },
+        {
+          "task": "opposed_links_with_exceptions",
+          "model": "historical_synaptic_i16",
+          "validation_curve": [
+            [
+              1,
+              {
+                "seen_correct": 1794,
+                "seen_total": 3584,
+                "novel_correct": 254,
+                "novel_total": 512
+              }
+            ],
+            [
+              2,
+              {
+                "seen_correct": 3239,
+                "seen_total": 3584,
+                "novel_correct": 254,
+                "novel_total": 512
+              }
+            ],
+            [
+              4,
+              {
+                "seen_correct": 3469,
+                "seen_total": 3584,
+                "novel_correct": 254,
+                "novel_total": 512
+              }
+            ],
+            [
+              8,
+              {
+                "seen_correct": 3577,
+                "seen_total": 3584,
+                "novel_correct": 254,
+                "novel_total": 512
+              }
+            ],
+            [
+              16,
+              {
+                "seen_correct": 3584,
+                "seen_total": 3584,
+                "novel_correct": 254,
+                "novel_total": 512
+              }
+            ]
+          ],
+          "holdout": {
+            "seen_correct": 3584,
+            "seen_total": 3584,
+            "novel_correct": 254,
+            "novel_total": 512
+          },
+          "changes": {
+            "evidence_updates": 57344,
+            "plastic_link_changes": 3632,
+            "representation_mutations": 0,
+            "width_promotions": 0,
+            "topology_changes": 0
+          },
+          "model_bytes": 9792,
+          "global_width_bits": null,
+          "train_ns": 16068821,
+          "holdout_ns": 22105
+        },
+        {
+          "task": "opposed_links_with_exceptions",
+          "model": "global_saturating_i16",
+          "validation_curve": [
+            [
+              1,
+              {
+                "seen_correct": 1794,
+                "seen_total": 3584,
+                "novel_correct": 254,
+                "novel_total": 512
+              }
+            ],
+            [
+              2,
+              {
+                "seen_correct": 1794,
+                "seen_total": 3584,
+                "novel_correct": 254,
+                "novel_total": 512
+              }
+            ],
+            [
+              4,
+              {
+                "seen_correct": 1794,
+                "seen_total": 3584,
+                "novel_correct": 254,
+                "novel_total": 512
+              }
+            ],
+            [
+              8,
+              {
+                "seen_correct": 1794,
+                "seen_total": 3584,
+                "novel_correct": 254,
+                "novel_total": 512
+              }
+            ],
+            [
+              16,
+              {
+                "seen_correct": 1794,
+                "seen_total": 3584,
+                "novel_correct": 254,
+                "novel_total": 512
+              }
+            ]
+          ],
+          "holdout": {
+            "seen_correct": 1794,
+            "seen_total": 3584,
+            "novel_correct": 254,
+            "novel_total": 512
+          },
+          "changes": {
+            "evidence_updates": 57344,
+            "plastic_link_changes": 54,
+            "representation_mutations": 0,
+            "width_promotions": 0,
+            "topology_changes": 0
+          },
+          "model_bytes": 26,
+          "global_width_bits": 16,
+          "train_ns": 521079,
+          "holdout_ns": 14273
+        },
+        {
+          "task": "opposed_links_with_exceptions",
+          "model": "global_adaptive_i16_i32_i64",
+          "validation_curve": [
+            [
+              1,
+              {
+                "seen_correct": 1794,
+                "seen_total": 3584,
+                "novel_correct": 254,
+                "novel_total": 512
+              }
+            ],
+            [
+              2,
+              {
+                "seen_correct": 1794,
+                "seen_total": 3584,
+                "novel_correct": 254,
+                "novel_total": 512
+              }
+            ],
+            [
+              4,
+              {
+                "seen_correct": 1794,
+                "seen_total": 3584,
+                "novel_correct": 254,
+                "novel_total": 512
+              }
+            ],
+            [
+              8,
+              {
+                "seen_correct": 1794,
+                "seen_total": 3584,
+                "novel_correct": 254,
+                "novel_total": 512
+              }
+            ],
+            [
+              16,
+              {
+                "seen_correct": 1794,
+                "seen_total": 3584,
+                "novel_correct": 254,
+                "novel_total": 512
+              }
+            ]
+          ],
+          "holdout": {
+            "seen_correct": 1794,
+            "seen_total": 3584,
+            "novel_correct": 254,
+            "novel_total": 512
+          },
+          "changes": {
+            "evidence_updates": 57344,
+            "plastic_link_changes": 54,
+            "representation_mutations": 0,
+            "width_promotions": 0,
+            "topology_changes": 0
+          },
+          "model_bytes": 26,
+          "global_width_bits": 16,
+          "train_ns": 332572,
+          "holdout_ns": 27563
+        },
+        {
+          "task": "opposed_links_with_exceptions",
+          "model": "link_only",
+          "validation_curve": [
+            [
+              1,
+              {
+                "seen_correct": 3073,
+                "seen_total": 3584,
+                "novel_correct": 445,
+                "novel_total": 512
+              }
+            ],
+            [
+              2,
+              {
+                "seen_correct": 3125,
+                "seen_total": 3584,
+                "novel_correct": 453,
+                "novel_total": 512
+              }
+            ],
+            [
+              4,
+              {
+                "seen_correct": 3130,
+                "seen_total": 3584,
+                "novel_correct": 454,
+                "novel_total": 512
+              }
+            ],
+            [
+              8,
+              {
+                "seen_correct": 3130,
+                "seen_total": 3584,
+                "novel_correct": 454,
+                "novel_total": 512
+              }
+            ],
+            [
+              16,
+              {
+                "seen_correct": 3130,
+                "seen_total": 3584,
+                "novel_correct": 454,
+                "novel_total": 512
+              }
+            ]
+          ],
+          "holdout": {
+            "seen_correct": 3130,
+            "seen_total": 3584,
+            "novel_correct": 454,
+            "novel_total": 512
+          },
+          "changes": {
+            "evidence_updates": 57344,
+            "plastic_link_changes": 576,
+            "representation_mutations": 0,
+            "width_promotions": 0,
+            "topology_changes": 0
+          },
+          "model_bytes": 1072,
+          "global_width_bits": null,
+          "train_ns": 375369,
+          "holdout_ns": 9341
+        },
+        {
+          "task": "opposed_links_with_exceptions",
+          "model": "link_local_bit_mutation",
+          "validation_curve": [
+            [
+              1,
+              {
+                "seen_correct": 3118,
+                "seen_total": 3584,
+                "novel_correct": 445,
+                "novel_total": 512
+              }
+            ],
+            [
+              2,
+              {
+                "seen_correct": 3239,
+                "seen_total": 3584,
+                "novel_correct": 453,
+                "novel_total": 512
+              }
+            ],
+            [
+              4,
+              {
+                "seen_correct": 3231,
+                "seen_total": 3584,
+                "novel_correct": 454,
+                "novel_total": 512
+              }
+            ],
+            [
+              8,
+              {
+                "seen_correct": 3259,
+                "seen_total": 3584,
+                "novel_correct": 454,
+                "novel_total": 512
+              }
+            ],
+            [
+              16,
+              {
+                "seen_correct": 3244,
+                "seen_total": 3584,
+                "novel_correct": 454,
+                "novel_total": 512
+              }
+            ]
+          ],
+          "holdout": {
+            "seen_correct": 3244,
+            "seen_total": 3584,
+            "novel_correct": 454,
+            "novel_total": 512
+          },
+          "changes": {
+            "evidence_updates": 57344,
+            "plastic_link_changes": 576,
+            "representation_mutations": 10192,
+            "width_promotions": 0,
+            "topology_changes": 0
+          },
+          "model_bytes": 1584,
+          "global_width_bits": null,
+          "train_ns": 4510946,
+          "holdout_ns": 11037
+        },
+        {
+          "task": "opposed_links_with_exceptions",
+          "model": "link_sparse_conflict_evidence",
+          "validation_curve": [
+            [
+              1,
+              {
+                "seen_correct": 3073,
+                "seen_total": 3584,
+                "novel_correct": 445,
+                "novel_total": 512
+              }
+            ],
+            [
+              2,
+              {
+                "seen_correct": 3238,
+                "seen_total": 3584,
+                "novel_correct": 453,
+                "novel_total": 512
+              }
+            ],
+            [
+              4,
+              {
+                "seen_correct": 3481,
+                "seen_total": 3584,
+                "novel_correct": 454,
+                "novel_total": 512
+              }
+            ],
+            [
+              8,
+              {
+                "seen_correct": 3543,
+                "seen_total": 3584,
+                "novel_correct": 454,
+                "novel_total": 512
+              }
+            ],
+            [
+              16,
+              {
+                "seen_correct": 3569,
+                "seen_total": 3584,
+                "novel_correct": 454,
+                "novel_total": 512
+              }
+            ]
+          ],
+          "holdout": {
+            "seen_correct": 3569,
+            "seen_total": 3584,
+            "novel_correct": 454,
+            "novel_total": 512
+          },
+          "changes": {
+            "evidence_updates": 88605,
+            "plastic_link_changes": 4387,
+            "representation_mutations": 0,
+            "width_promotions": 0,
+            "topology_changes": 0
+          },
+          "model_bytes": 66608,
+          "global_width_bits": null,
+          "train_ns": 3111730,
+          "holdout_ns": 121294
+        }
+      ]
+    },
+    {
+      "seed": 71,
+      "lanes": 4096,
+      "lanes_per_link": 8,
+      "epochs": 16,
+      "examples_per_epoch": 3584,
+      "noise_per_mille": 100,
+      "trials": [
+        {
+          "task": "shared_polarity",
+          "model": "frozen_identity",
+          "validation_curve": [
+            [
+              1,
+              {
+                "seen_correct": 0,
+                "seen_total": 3584,
+                "novel_correct": 0,
+                "novel_total": 512
+              }
+            ],
+            [
+              2,
+              {
+                "seen_correct": 0,
+                "seen_total": 3584,
+                "novel_correct": 0,
+                "novel_total": 512
+              }
+            ],
+            [
+              4,
+              {
+                "seen_correct": 0,
+                "seen_total": 3584,
+                "novel_correct": 0,
+                "novel_total": 512
+              }
+            ],
+            [
+              8,
+              {
+                "seen_correct": 0,
+                "seen_total": 3584,
+                "novel_correct": 0,
+                "novel_total": 512
+              }
+            ],
+            [
+              16,
+              {
+                "seen_correct": 0,
+                "seen_total": 3584,
+                "novel_correct": 0,
+                "novel_total": 512
+              }
+            ]
+          ],
+          "holdout": {
+            "seen_correct": 0,
+            "seen_total": 3584,
+            "novel_correct": 0,
+            "novel_total": 512
+          },
+          "changes": {
+            "evidence_updates": 0,
+            "plastic_link_changes": 0,
+            "representation_mutations": 0,
+            "width_promotions": 0,
+            "topology_changes": 0
+          },
+          "model_bytes": 0,
+          "global_width_bits": null,
+          "train_ns": 326,
+          "holdout_ns": 5586
+        },
+        {
+          "task": "shared_polarity",
+          "model": "historical_synaptic_i16",
+          "validation_curve": [
+            [
+              1,
+              {
+                "seen_correct": 0,
+                "seen_total": 3584,
+                "novel_correct": 0,
+                "novel_total": 512
+              }
+            ],
+            [
+              2,
+              {
+                "seen_correct": 2906,
+                "seen_total": 3584,
+                "novel_correct": 0,
+                "novel_total": 512
+              }
+            ],
+            [
+              4,
+              {
+                "seen_correct": 3408,
+                "seen_total": 3584,
+                "novel_correct": 0,
+                "novel_total": 512
+              }
+            ],
+            [
+              8,
+              {
+                "seen_correct": 3571,
+                "seen_total": 3584,
+                "novel_correct": 0,
+                "novel_total": 512
+              }
+            ],
+            [
+              16,
+              {
+                "seen_correct": 3584,
+                "seen_total": 3584,
+                "novel_correct": 0,
+                "novel_total": 512
+              }
+            ]
+          ],
+          "holdout": {
+            "seen_correct": 3584,
+            "seen_total": 3584,
+            "novel_correct": 0,
+            "novel_total": 512
+          },
+          "changes": {
+            "evidence_updates": 57344,
+            "plastic_link_changes": 3625,
+            "representation_mutations": 0,
+            "width_promotions": 0,
+            "topology_changes": 0
+          },
+          "model_bytes": 9792,
+          "global_width_bits": null,
+          "train_ns": 15182774,
+          "holdout_ns": 21633
+        },
+        {
+          "task": "shared_polarity",
+          "model": "global_saturating_i16",
+          "validation_curve": [
+            [
+              1,
+              {
+                "seen_correct": 3584,
+                "seen_total": 3584,
+                "novel_correct": 512,
+                "novel_total": 512
+              }
+            ],
+            [
+              2,
+              {
+                "seen_correct": 3584,
+                "seen_total": 3584,
+                "novel_correct": 512,
+                "novel_total": 512
+              }
+            ],
+            [
+              4,
+              {
+                "seen_correct": 3584,
+                "seen_total": 3584,
+                "novel_correct": 512,
+                "novel_total": 512
+              }
+            ],
+            [
+              8,
+              {
+                "seen_correct": 3584,
+                "seen_total": 3584,
+                "novel_correct": 512,
+                "novel_total": 512
+              }
+            ],
+            [
+              16,
+              {
+                "seen_correct": 3584,
+                "seen_total": 3584,
+                "novel_correct": 512,
+                "novel_total": 512
+              }
+            ]
+          ],
+          "holdout": {
+            "seen_correct": 3584,
+            "seen_total": 3584,
+            "novel_correct": 512,
+            "novel_total": 512
+          },
+          "changes": {
+            "evidence_updates": 44171,
+            "plastic_link_changes": 1,
+            "representation_mutations": 0,
+            "width_promotions": 0,
+            "topology_changes": 0
+          },
+          "model_bytes": 26,
+          "global_width_bits": 16,
+          "train_ns": 390768,
+          "holdout_ns": 10256
+        },
+        {
+          "task": "shared_polarity",
+          "model": "global_adaptive_i16_i32_i64",
+          "validation_curve": [
+            [
+              1,
+              {
+                "seen_correct": 3584,
+                "seen_total": 3584,
+                "novel_correct": 512,
+                "novel_total": 512
+              }
+            ],
+            [
+              2,
+              {
+                "seen_correct": 3584,
+                "seen_total": 3584,
+                "novel_correct": 512,
+                "novel_total": 512
+              }
+            ],
+            [
+              4,
+              {
+                "seen_correct": 3584,
+                "seen_total": 3584,
+                "novel_correct": 512,
+                "novel_total": 512
+              }
+            ],
+            [
+              8,
+              {
+                "seen_correct": 3584,
+                "seen_total": 3584,
+                "novel_correct": 512,
+                "novel_total": 512
+              }
+            ],
+            [
+              16,
+              {
+                "seen_correct": 3584,
+                "seen_total": 3584,
+                "novel_correct": 512,
+                "novel_total": 512
+              }
+            ]
+          ],
+          "holdout": {
+            "seen_correct": 3584,
+            "seen_total": 3584,
+            "novel_correct": 512,
+            "novel_total": 512
+          },
+          "changes": {
+            "evidence_updates": 57344,
+            "plastic_link_changes": 1,
+            "representation_mutations": 0,
+            "width_promotions": 1,
+            "topology_changes": 0
+          },
+          "model_bytes": 28,
+          "global_width_bits": 32,
+          "train_ns": 346765,
+          "holdout_ns": 28308
+        },
+        {
+          "task": "shared_polarity",
+          "model": "link_only",
+          "validation_curve": [
+            [
+              1,
+              {
+                "seen_correct": 3577,
+                "seen_total": 3584,
+                "novel_correct": 511,
+                "novel_total": 512
+              }
+            ],
+            [
+              2,
+              {
+                "seen_correct": 3584,
+                "seen_total": 3584,
+                "novel_correct": 512,
+                "novel_total": 512
+              }
+            ],
+            [
+              4,
+              {
+                "seen_correct": 3584,
+                "seen_total": 3584,
+                "novel_correct": 512,
+                "novel_total": 512
+              }
+            ],
+            [
+              8,
+              {
+                "seen_correct": 3584,
+                "seen_total": 3584,
+                "novel_correct": 512,
+                "novel_total": 512
+              }
+            ],
+            [
+              16,
+              {
+                "seen_correct": 3584,
+                "seen_total": 3584,
+                "novel_correct": 512,
+                "novel_total": 512
+              }
+            ]
+          ],
+          "holdout": {
+            "seen_correct": 3584,
+            "seen_total": 3584,
+            "novel_correct": 512,
+            "novel_total": 512
+          },
+          "changes": {
+            "evidence_updates": 57344,
+            "plastic_link_changes": 600,
+            "representation_mutations": 0,
+            "width_promotions": 0,
+            "topology_changes": 0
+          },
+          "model_bytes": 1072,
+          "global_width_bits": null,
+          "train_ns": 268350,
+          "holdout_ns": 8605
+        },
+        {
+          "task": "shared_polarity",
+          "model": "link_local_bit_mutation",
+          "validation_curve": [
+            [
+              1,
+              {
+                "seen_correct": 3285,
+                "seen_total": 3584,
+                "novel_correct": 511,
+                "novel_total": 512
+              }
+            ],
+            [
+              2,
+              {
+                "seen_correct": 3216,
+                "seen_total": 3584,
+                "novel_correct": 512,
+                "novel_total": 512
+              }
+            ],
+            [
+              4,
+              {
+                "seen_correct": 3225,
+                "seen_total": 3584,
+                "novel_correct": 512,
+                "novel_total": 512
+              }
+            ],
+            [
+              8,
+              {
+                "seen_correct": 3209,
+                "seen_total": 3584,
+                "novel_correct": 512,
+                "novel_total": 512
+              }
+            ],
+            [
+              16,
+              {
+                "seen_correct": 3231,
+                "seen_total": 3584,
+                "novel_correct": 512,
+                "novel_total": 512
+              }
+            ]
+          ],
+          "holdout": {
+            "seen_correct": 3231,
+            "seen_total": 3584,
+            "novel_correct": 512,
+            "novel_total": 512
+          },
+          "changes": {
+            "evidence_updates": 57344,
+            "plastic_link_changes": 600,
+            "representation_mutations": 9933,
+            "width_promotions": 0,
+            "topology_changes": 0
+          },
+          "model_bytes": 1584,
+          "global_width_bits": null,
+          "train_ns": 466732,
+          "holdout_ns": 9753
+        },
+        {
+          "task": "shared_polarity",
+          "model": "link_sparse_conflict_evidence",
+          "validation_curve": [
+            [
+              1,
+              {
+                "seen_correct": 3577,
+                "seen_total": 3584,
+                "novel_correct": 511,
+                "novel_total": 512
+              }
+            ],
+            [
+              2,
+              {
+                "seen_correct": 3570,
+                "seen_total": 3584,
+                "novel_correct": 512,
+                "novel_total": 512
+              }
+            ],
+            [
+              4,
+              {
+                "seen_correct": 3546,
+                "seen_total": 3584,
+                "novel_correct": 512,
+                "novel_total": 512
+              }
+            ],
+            [
+              8,
+              {
+                "seen_correct": 3545,
+                "seen_total": 3584,
+                "novel_correct": 512,
+                "novel_total": 512
+              }
+            ],
+            [
+              16,
+              {
+                "seen_correct": 3568,
+                "seen_total": 3584,
+                "novel_correct": 512,
+                "novel_total": 512
+              }
+            ]
+          ],
+          "holdout": {
+            "seen_correct": 3568,
+            "seen_total": 3584,
+            "novel_correct": 512,
+            "novel_total": 512
+          },
+          "changes": {
+            "evidence_updates": 86441,
+            "plastic_link_changes": 4337,
+            "representation_mutations": 0,
+            "width_promotions": 0,
+            "topology_changes": 0
+          },
+          "model_bytes": 66608,
+          "global_width_bits": null,
+          "train_ns": 2771987,
+          "holdout_ns": 117478
+        },
+        {
+          "task": "opposed_links_with_exceptions",
+          "model": "frozen_identity",
+          "validation_curve": [
+            [
+              1,
+              {
+                "seen_correct": 1802,
+                "seen_total": 3584,
+                "novel_correct": 246,
+                "novel_total": 512
+              }
+            ],
+            [
+              2,
+              {
+                "seen_correct": 1802,
+                "seen_total": 3584,
+                "novel_correct": 246,
+                "novel_total": 512
+              }
+            ],
+            [
+              4,
+              {
+                "seen_correct": 1802,
+                "seen_total": 3584,
+                "novel_correct": 246,
+                "novel_total": 512
+              }
+            ],
+            [
+              8,
+              {
+                "seen_correct": 1802,
+                "seen_total": 3584,
+                "novel_correct": 246,
+                "novel_total": 512
+              }
+            ],
+            [
+              16,
+              {
+                "seen_correct": 1802,
+                "seen_total": 3584,
+                "novel_correct": 246,
+                "novel_total": 512
+              }
+            ]
+          ],
+          "holdout": {
+            "seen_correct": 1802,
+            "seen_total": 3584,
+            "novel_correct": 246,
+            "novel_total": 512
+          },
+          "changes": {
+            "evidence_updates": 0,
+            "plastic_link_changes": 0,
+            "representation_mutations": 0,
+            "width_promotions": 0,
+            "topology_changes": 0
+          },
+          "model_bytes": 0,
+          "global_width_bits": null,
+          "train_ns": 323,
+          "holdout_ns": 5826
+        },
+        {
+          "task": "opposed_links_with_exceptions",
+          "model": "historical_synaptic_i16",
+          "validation_curve": [
+            [
+              1,
+              {
+                "seen_correct": 1802,
+                "seen_total": 3584,
+                "novel_correct": 246,
+                "novel_total": 512
+              }
+            ],
+            [
+              2,
+              {
+                "seen_correct": 3233,
+                "seen_total": 3584,
+                "novel_correct": 246,
+                "novel_total": 512
+              }
+            ],
+            [
+              4,
+              {
+                "seen_correct": 3478,
+                "seen_total": 3584,
+                "novel_correct": 246,
+                "novel_total": 512
+              }
+            ],
+            [
+              8,
+              {
+                "seen_correct": 3575,
+                "seen_total": 3584,
+                "novel_correct": 246,
+                "novel_total": 512
+              }
+            ],
+            [
+              16,
+              {
+                "seen_correct": 3584,
+                "seen_total": 3584,
+                "novel_correct": 246,
+                "novel_total": 512
+              }
+            ]
+          ],
+          "holdout": {
+            "seen_correct": 3584,
+            "seen_total": 3584,
+            "novel_correct": 246,
+            "novel_total": 512
+          },
+          "changes": {
+            "evidence_updates": 57344,
+            "plastic_link_changes": 3625,
+            "representation_mutations": 0,
+            "width_promotions": 0,
+            "topology_changes": 0
+          },
+          "model_bytes": 9792,
+          "global_width_bits": null,
+          "train_ns": 21334732,
+          "holdout_ns": 25010
+        },
+        {
+          "task": "opposed_links_with_exceptions",
+          "model": "global_saturating_i16",
+          "validation_curve": [
+            [
+              1,
+              {
+                "seen_correct": 1802,
+                "seen_total": 3584,
+                "novel_correct": 246,
+                "novel_total": 512
+              }
+            ],
+            [
+              2,
+              {
+                "seen_correct": 1802,
+                "seen_total": 3584,
+                "novel_correct": 246,
+                "novel_total": 512
+              }
+            ],
+            [
+              4,
+              {
+                "seen_correct": 1802,
+                "seen_total": 3584,
+                "novel_correct": 246,
+                "novel_total": 512
+              }
+            ],
+            [
+              8,
+              {
+                "seen_correct": 1802,
+                "seen_total": 3584,
+                "novel_correct": 246,
+                "novel_total": 512
+              }
+            ],
+            [
+              16,
+              {
+                "seen_correct": 1782,
+                "seen_total": 3584,
+                "novel_correct": 266,
+                "novel_total": 512
+              }
+            ]
+          ],
+          "holdout": {
+            "seen_correct": 1782,
+            "seen_total": 3584,
+            "novel_correct": 266,
+            "novel_total": 512
+          },
+          "changes": {
+            "evidence_updates": 57344,
+            "plastic_link_changes": 611,
+            "representation_mutations": 0,
+            "width_promotions": 0,
+            "topology_changes": 0
+          },
+          "model_bytes": 26,
+          "global_width_bits": 16,
+          "train_ns": 824934,
+          "holdout_ns": 15218
+        },
+        {
+          "task": "opposed_links_with_exceptions",
+          "model": "global_adaptive_i16_i32_i64",
+          "validation_curve": [
+            [
+              1,
+              {
+                "seen_correct": 1802,
+                "seen_total": 3584,
+                "novel_correct": 246,
+                "novel_total": 512
+              }
+            ],
+            [
+              2,
+              {
+                "seen_correct": 1802,
+                "seen_total": 3584,
+                "novel_correct": 246,
+                "novel_total": 512
+              }
+            ],
+            [
+              4,
+              {
+                "seen_correct": 1802,
+                "seen_total": 3584,
+                "novel_correct": 246,
+                "novel_total": 512
+              }
+            ],
+            [
+              8,
+              {
+                "seen_correct": 1802,
+                "seen_total": 3584,
+                "novel_correct": 246,
+                "novel_total": 512
+              }
+            ],
+            [
+              16,
+              {
+                "seen_correct": 1782,
+                "seen_total": 3584,
+                "novel_correct": 266,
+                "novel_total": 512
+              }
+            ]
+          ],
+          "holdout": {
+            "seen_correct": 1782,
+            "seen_total": 3584,
+            "novel_correct": 266,
+            "novel_total": 512
+          },
+          "changes": {
+            "evidence_updates": 57344,
+            "plastic_link_changes": 611,
+            "representation_mutations": 0,
+            "width_promotions": 0,
+            "topology_changes": 0
+          },
+          "model_bytes": 26,
+          "global_width_bits": 16,
+          "train_ns": 6277127,
+          "holdout_ns": 13625
+        },
+        {
+          "task": "opposed_links_with_exceptions",
+          "model": "link_only",
+          "validation_curve": [
+            [
+              1,
+              {
+                "seen_correct": 3099,
+                "seen_total": 3584,
+                "novel_correct": 443,
+                "novel_total": 512
+              }
+            ],
+            [
+              2,
+              {
+                "seen_correct": 3129,
+                "seen_total": 3584,
+                "novel_correct": 449,
+                "novel_total": 512
+              }
+            ],
+            [
+              4,
+              {
+                "seen_correct": 3134,
+                "seen_total": 3584,
+                "novel_correct": 450,
+                "novel_total": 512
+              }
+            ],
+            [
+              8,
+              {
+                "seen_correct": 3134,
+                "seen_total": 3584,
+                "novel_correct": 450,
+                "novel_total": 512
+              }
+            ],
+            [
+              16,
+              {
+                "seen_correct": 3134,
+                "seen_total": 3584,
+                "novel_correct": 450,
+                "novel_total": 512
+              }
+            ]
+          ],
+          "holdout": {
+            "seen_correct": 3134,
+            "seen_total": 3584,
+            "novel_correct": 450,
+            "novel_total": 512
+          },
+          "changes": {
+            "evidence_updates": 57344,
+            "plastic_link_changes": 516,
+            "representation_mutations": 0,
+            "width_promotions": 0,
+            "topology_changes": 0
+          },
+          "model_bytes": 1072,
+          "global_width_bits": null,
+          "train_ns": 328548,
+          "holdout_ns": 11351
+        },
+        {
+          "task": "opposed_links_with_exceptions",
+          "model": "link_local_bit_mutation",
+          "validation_curve": [
+            [
+              1,
+              {
+                "seen_correct": 3145,
+                "seen_total": 3584,
+                "novel_correct": 443,
+                "novel_total": 512
+              }
+            ],
+            [
+              2,
+              {
+                "seen_correct": 3204,
+                "seen_total": 3584,
+                "novel_correct": 449,
+                "novel_total": 512
+              }
+            ],
+            [
+              4,
+              {
+                "seen_correct": 3222,
+                "seen_total": 3584,
+                "novel_correct": 450,
+                "novel_total": 512
+              }
+            ],
+            [
+              8,
+              {
+                "seen_correct": 3209,
+                "seen_total": 3584,
+                "novel_correct": 450,
+                "novel_total": 512
+              }
+            ],
+            [
+              16,
+              {
+                "seen_correct": 3231,
+                "seen_total": 3584,
+                "novel_correct": 450,
+                "novel_total": 512
+              }
+            ]
+          ],
+          "holdout": {
+            "seen_correct": 3231,
+            "seen_total": 3584,
+            "novel_correct": 450,
+            "novel_total": 512
+          },
+          "changes": {
+            "evidence_updates": 57344,
+            "plastic_link_changes": 516,
+            "representation_mutations": 10355,
+            "width_promotions": 0,
+            "topology_changes": 0
+          },
+          "model_bytes": 1584,
+          "global_width_bits": null,
+          "train_ns": 726312,
+          "holdout_ns": 10291
+        },
+        {
+          "task": "opposed_links_with_exceptions",
+          "model": "link_sparse_conflict_evidence",
+          "validation_curve": [
+            [
+              1,
+              {
+                "seen_correct": 3099,
+                "seen_total": 3584,
+                "novel_correct": 443,
+                "novel_total": 512
+              }
+            ],
+            [
+              2,
+              {
+                "seen_correct": 3244,
+                "seen_total": 3584,
+                "novel_correct": 449,
+                "novel_total": 512
+              }
+            ],
+            [
+              4,
+              {
+                "seen_correct": 3472,
+                "seen_total": 3584,
+                "novel_correct": 450,
+                "novel_total": 512
+              }
+            ],
+            [
+              8,
+              {
+                "seen_correct": 3539,
+                "seen_total": 3584,
+                "novel_correct": 450,
+                "novel_total": 512
+              }
+            ],
+            [
+              16,
+              {
+                "seen_correct": 3569,
+                "seen_total": 3584,
+                "novel_correct": 450,
+                "novel_total": 512
+              }
+            ]
+          ],
+          "holdout": {
+            "seen_correct": 3569,
+            "seen_total": 3584,
+            "novel_correct": 450,
+            "novel_total": 512
+          },
+          "changes": {
+            "evidence_updates": 88618,
+            "plastic_link_changes": 4295,
+            "representation_mutations": 0,
+            "width_promotions": 0,
+            "topology_changes": 0
+          },
+          "model_bytes": 66608,
+          "global_width_bits": null,
+          "train_ns": 6696459,
+          "holdout_ns": 113912
+        }
+      ]
+    },
+    {
+      "seed": 101,
+      "lanes": 4096,
+      "lanes_per_link": 8,
+      "epochs": 16,
+      "examples_per_epoch": 3584,
+      "noise_per_mille": 100,
+      "trials": [
+        {
+          "task": "shared_polarity",
+          "model": "frozen_identity",
+          "validation_curve": [
+            [
+              1,
+              {
+                "seen_correct": 0,
+                "seen_total": 3584,
+                "novel_correct": 0,
+                "novel_total": 512
+              }
+            ],
+            [
+              2,
+              {
+                "seen_correct": 0,
+                "seen_total": 3584,
+                "novel_correct": 0,
+                "novel_total": 512
+              }
+            ],
+            [
+              4,
+              {
+                "seen_correct": 0,
+                "seen_total": 3584,
+                "novel_correct": 0,
+                "novel_total": 512
+              }
+            ],
+            [
+              8,
+              {
+                "seen_correct": 0,
+                "seen_total": 3584,
+                "novel_correct": 0,
+                "novel_total": 512
+              }
+            ],
+            [
+              16,
+              {
+                "seen_correct": 0,
+                "seen_total": 3584,
+                "novel_correct": 0,
+                "novel_total": 512
+              }
+            ]
+          ],
+          "holdout": {
+            "seen_correct": 0,
+            "seen_total": 3584,
+            "novel_correct": 0,
+            "novel_total": 512
+          },
+          "changes": {
+            "evidence_updates": 0,
+            "plastic_link_changes": 0,
+            "representation_mutations": 0,
+            "width_promotions": 0,
+            "topology_changes": 0
+          },
+          "model_bytes": 0,
+          "global_width_bits": null,
+          "train_ns": 390,
+          "holdout_ns": 5622
+        },
+        {
+          "task": "shared_polarity",
+          "model": "historical_synaptic_i16",
+          "validation_curve": [
+            [
+              1,
+              {
+                "seen_correct": 0,
+                "seen_total": 3584,
+                "novel_correct": 0,
+                "novel_total": 512
+              }
+            ],
+            [
+              2,
+              {
+                "seen_correct": 2908,
+                "seen_total": 3584,
+                "novel_correct": 0,
+                "novel_total": 512
+              }
+            ],
+            [
+              4,
+              {
+                "seen_correct": 3417,
+                "seen_total": 3584,
+                "novel_correct": 0,
+                "novel_total": 512
+              }
+            ],
+            [
+              8,
+              {
+                "seen_correct": 3570,
+                "seen_total": 3584,
+                "novel_correct": 0,
+                "novel_total": 512
+              }
+            ],
+            [
+              16,
+              {
+                "seen_correct": 3584,
+                "seen_total": 3584,
+                "novel_correct": 0,
+                "novel_total": 512
+              }
+            ]
+          ],
+          "holdout": {
+            "seen_correct": 3584,
+            "seen_total": 3584,
+            "novel_correct": 0,
+            "novel_total": 512
+          },
+          "changes": {
+            "evidence_updates": 57344,
+            "plastic_link_changes": 3627,
+            "representation_mutations": 0,
+            "width_promotions": 0,
+            "topology_changes": 0
+          },
+          "model_bytes": 9792,
+          "global_width_bits": null,
+          "train_ns": 16553247,
+          "holdout_ns": 22906
+        },
+        {
+          "task": "shared_polarity",
+          "model": "global_saturating_i16",
+          "validation_curve": [
+            [
+              1,
+              {
+                "seen_correct": 3584,
+                "seen_total": 3584,
+                "novel_correct": 512,
+                "novel_total": 512
+              }
+            ],
+            [
+              2,
+              {
+                "seen_correct": 3584,
+                "seen_total": 3584,
+                "novel_correct": 512,
+                "novel_total": 512
+              }
+            ],
+            [
+              4,
+              {
+                "seen_correct": 3584,
+                "seen_total": 3584,
+                "novel_correct": 512,
+                "novel_total": 512
+              }
+            ],
+            [
+              8,
+              {
+                "seen_correct": 3584,
+                "seen_total": 3584,
+                "novel_correct": 512,
+                "novel_total": 512
+              }
+            ],
+            [
+              16,
+              {
+                "seen_correct": 3584,
+                "seen_total": 3584,
+                "novel_correct": 512,
+                "novel_total": 512
+              }
+            ]
+          ],
+          "holdout": {
+            "seen_correct": 3584,
+            "seen_total": 3584,
+            "novel_correct": 512,
+            "novel_total": 512
+          },
+          "changes": {
+            "evidence_updates": 44331,
+            "plastic_link_changes": 1,
+            "representation_mutations": 0,
+            "width_promotions": 0,
+            "topology_changes": 0
+          },
+          "model_bytes": 26,
+          "global_width_bits": 16,
+          "train_ns": 651322,
+          "holdout_ns": 30091
+        },
+        {
+          "task": "shared_polarity",
+          "model": "global_adaptive_i16_i32_i64",
+          "validation_curve": [
+            [
+              1,
+              {
+                "seen_correct": 3584,
+                "seen_total": 3584,
+                "novel_correct": 512,
+                "novel_total": 512
+              }
+            ],
+            [
+              2,
+              {
+                "seen_correct": 3584,
+                "seen_total": 3584,
+                "novel_correct": 512,
+                "novel_total": 512
+              }
+            ],
+            [
+              4,
+              {
+                "seen_correct": 3584,
+                "seen_total": 3584,
+                "novel_correct": 512,
+                "novel_total": 512
+              }
+            ],
+            [
+              8,
+              {
+                "seen_correct": 3584,
+                "seen_total": 3584,
+                "novel_correct": 512,
+                "novel_total": 512
+              }
+            ],
+            [
+              16,
+              {
+                "seen_correct": 3584,
+                "seen_total": 3584,
+                "novel_correct": 512,
+                "novel_total": 512
+              }
+            ]
+          ],
+          "holdout": {
+            "seen_correct": 3584,
+            "seen_total": 3584,
+            "novel_correct": 512,
+            "novel_total": 512
+          },
+          "changes": {
+            "evidence_updates": 57344,
+            "plastic_link_changes": 1,
+            "representation_mutations": 0,
+            "width_promotions": 1,
+            "topology_changes": 0
+          },
+          "model_bytes": 28,
+          "global_width_bits": 32,
+          "train_ns": 476438,
+          "holdout_ns": 9387
+        },
+        {
+          "task": "shared_polarity",
+          "model": "link_only",
+          "validation_curve": [
+            [
+              1,
+              {
+                "seen_correct": 3563,
+                "seen_total": 3584,
+                "novel_correct": 509,
+                "novel_total": 512
+              }
+            ],
+            [
+              2,
+              {
+                "seen_correct": 3584,
+                "seen_total": 3584,
+                "novel_correct": 512,
+                "novel_total": 512
+              }
+            ],
+            [
+              4,
+              {
+                "seen_correct": 3584,
+                "seen_total": 3584,
+                "novel_correct": 512,
+                "novel_total": 512
+              }
+            ],
+            [
+              8,
+              {
+                "seen_correct": 3584,
+                "seen_total": 3584,
+                "novel_correct": 512,
+                "novel_total": 512
+              }
+            ],
+            [
+              16,
+              {
+                "seen_correct": 3584,
+                "seen_total": 3584,
+                "novel_correct": 512,
+                "novel_total": 512
+              }
+            ]
+          ],
+          "holdout": {
+            "seen_correct": 3584,
+            "seen_total": 3584,
+            "novel_correct": 512,
+            "novel_total": 512
+          },
+          "changes": {
+            "evidence_updates": 57344,
+            "plastic_link_changes": 614,
+            "representation_mutations": 0,
+            "width_promotions": 0,
+            "topology_changes": 0
+          },
+          "model_bytes": 1072,
+          "global_width_bits": null,
+          "train_ns": 407708,
+          "holdout_ns": 10507
+        },
+        {
+          "task": "shared_polarity",
+          "model": "link_local_bit_mutation",
+          "validation_curve": [
+            [
+              1,
+              {
+                "seen_correct": 3292,
+                "seen_total": 3584,
+                "novel_correct": 509,
+                "novel_total": 512
+              }
+            ],
+            [
+              2,
+              {
+                "seen_correct": 3210,
+                "seen_total": 3584,
+                "novel_correct": 512,
+                "novel_total": 512
+              }
+            ],
+            [
+              4,
+              {
+                "seen_correct": 3222,
+                "seen_total": 3584,
+                "novel_correct": 512,
+                "novel_total": 512
+              }
+            ],
+            [
+              8,
+              {
+                "seen_correct": 3233,
+                "seen_total": 3584,
+                "novel_correct": 512,
+                "novel_total": 512
+              }
+            ],
+            [
+              16,
+              {
+                "seen_correct": 3199,
+                "seen_total": 3584,
+                "novel_correct": 512,
+                "novel_total": 512
+              }
+            ]
+          ],
+          "holdout": {
+            "seen_correct": 3199,
+            "seen_total": 3584,
+            "novel_correct": 512,
+            "novel_total": 512
+          },
+          "changes": {
+            "evidence_updates": 57344,
+            "plastic_link_changes": 614,
+            "representation_mutations": 10023,
+            "width_promotions": 0,
+            "topology_changes": 0
+          },
+          "model_bytes": 1584,
+          "global_width_bits": null,
+          "train_ns": 497389,
+          "holdout_ns": 10425
+        },
+        {
+          "task": "shared_polarity",
+          "model": "link_sparse_conflict_evidence",
+          "validation_curve": [
+            [
+              1,
+              {
+                "seen_correct": 3563,
+                "seen_total": 3584,
+                "novel_correct": 509,
+                "novel_total": 512
+              }
+            ],
+            [
+              2,
+              {
+                "seen_correct": 3575,
+                "seen_total": 3584,
+                "novel_correct": 512,
+                "novel_total": 512
+              }
+            ],
+            [
+              4,
+              {
+                "seen_correct": 3554,
+                "seen_total": 3584,
+                "novel_correct": 512,
+                "novel_total": 512
+              }
+            ],
+            [
+              8,
+              {
+                "seen_correct": 3556,
+                "seen_total": 3584,
+                "novel_correct": 512,
+                "novel_total": 512
+              }
+            ],
+            [
+              16,
+              {
+                "seen_correct": 3566,
+                "seen_total": 3584,
+                "novel_correct": 512,
+                "novel_total": 512
+              }
+            ]
+          ],
+          "holdout": {
+            "seen_correct": 3566,
+            "seen_total": 3584,
+            "novel_correct": 512,
+            "novel_total": 512
+          },
+          "changes": {
+            "evidence_updates": 86815,
+            "plastic_link_changes": 4284,
+            "representation_mutations": 0,
+            "width_promotions": 0,
+            "topology_changes": 0
+          },
+          "model_bytes": 66608,
+          "global_width_bits": null,
+          "train_ns": 7060377,
+          "holdout_ns": 133618
+        },
+        {
+          "task": "opposed_links_with_exceptions",
+          "model": "frozen_identity",
+          "validation_curve": [
+            [
+              1,
+              {
+                "seen_correct": 1793,
+                "seen_total": 3584,
+                "novel_correct": 255,
+                "novel_total": 512
+              }
+            ],
+            [
+              2,
+              {
+                "seen_correct": 1793,
+                "seen_total": 3584,
+                "novel_correct": 255,
+                "novel_total": 512
+              }
+            ],
+            [
+              4,
+              {
+                "seen_correct": 1793,
+                "seen_total": 3584,
+                "novel_correct": 255,
+                "novel_total": 512
+              }
+            ],
+            [
+              8,
+              {
+                "seen_correct": 1793,
+                "seen_total": 3584,
+                "novel_correct": 255,
+                "novel_total": 512
+              }
+            ],
+            [
+              16,
+              {
+                "seen_correct": 1793,
+                "seen_total": 3584,
+                "novel_correct": 255,
+                "novel_total": 512
+              }
+            ]
+          ],
+          "holdout": {
+            "seen_correct": 1793,
+            "seen_total": 3584,
+            "novel_correct": 255,
+            "novel_total": 512
+          },
+          "changes": {
+            "evidence_updates": 0,
+            "plastic_link_changes": 0,
+            "representation_mutations": 0,
+            "width_promotions": 0,
+            "topology_changes": 0
+          },
+          "model_bytes": 0,
+          "global_width_bits": null,
+          "train_ns": 334,
+          "holdout_ns": 5572
+        },
+        {
+          "task": "opposed_links_with_exceptions",
+          "model": "historical_synaptic_i16",
+          "validation_curve": [
+            [
+              1,
+              {
+                "seen_correct": 1793,
+                "seen_total": 3584,
+                "novel_correct": 255,
+                "novel_total": 512
+              }
+            ],
+            [
+              2,
+              {
+                "seen_correct": 3231,
+                "seen_total": 3584,
+                "novel_correct": 255,
+                "novel_total": 512
+              }
+            ],
+            [
+              4,
+              {
+                "seen_correct": 3483,
+                "seen_total": 3584,
+                "novel_correct": 255,
+                "novel_total": 512
+              }
+            ],
+            [
+              8,
+              {
+                "seen_correct": 3572,
+                "seen_total": 3584,
+                "novel_correct": 255,
+                "novel_total": 512
+              }
+            ],
+            [
+              16,
+              {
+                "seen_correct": 3584,
+                "seen_total": 3584,
+                "novel_correct": 255,
+                "novel_total": 512
+              }
+            ]
+          ],
+          "holdout": {
+            "seen_correct": 3584,
+            "seen_total": 3584,
+            "novel_correct": 255,
+            "novel_total": 512
+          },
+          "changes": {
+            "evidence_updates": 57344,
+            "plastic_link_changes": 3627,
+            "representation_mutations": 0,
+            "width_promotions": 0,
+            "topology_changes": 0
+          },
+          "model_bytes": 9792,
+          "global_width_bits": null,
+          "train_ns": 15169290,
+          "holdout_ns": 22561
+        },
+        {
+          "task": "opposed_links_with_exceptions",
+          "model": "global_saturating_i16",
+          "validation_curve": [
+            [
+              1,
+              {
+                "seen_correct": 1791,
+                "seen_total": 3584,
+                "novel_correct": 257,
+                "novel_total": 512
+              }
+            ],
+            [
+              2,
+              {
+                "seen_correct": 1791,
+                "seen_total": 3584,
+                "novel_correct": 257,
+                "novel_total": 512
+              }
+            ],
+            [
+              4,
+              {
+                "seen_correct": 1791,
+                "seen_total": 3584,
+                "novel_correct": 257,
+                "novel_total": 512
+              }
+            ],
+            [
+              8,
+              {
+                "seen_correct": 1791,
+                "seen_total": 3584,
+                "novel_correct": 257,
+                "novel_total": 512
+              }
+            ],
+            [
+              16,
+              {
+                "seen_correct": 1791,
+                "seen_total": 3584,
+                "novel_correct": 257,
+                "novel_total": 512
+              }
+            ]
+          ],
+          "holdout": {
+            "seen_correct": 1791,
+            "seen_total": 3584,
+            "novel_correct": 257,
+            "novel_total": 512
+          },
+          "changes": {
+            "evidence_updates": 57344,
+            "plastic_link_changes": 331,
+            "representation_mutations": 0,
+            "width_promotions": 0,
+            "topology_changes": 0
+          },
+          "model_bytes": 26,
+          "global_width_bits": 16,
+          "train_ns": 345899,
+          "holdout_ns": 10435
+        },
+        {
+          "task": "opposed_links_with_exceptions",
+          "model": "global_adaptive_i16_i32_i64",
+          "validation_curve": [
+            [
+              1,
+              {
+                "seen_correct": 1791,
+                "seen_total": 3584,
+                "novel_correct": 257,
+                "novel_total": 512
+              }
+            ],
+            [
+              2,
+              {
+                "seen_correct": 1791,
+                "seen_total": 3584,
+                "novel_correct": 257,
+                "novel_total": 512
+              }
+            ],
+            [
+              4,
+              {
+                "seen_correct": 1791,
+                "seen_total": 3584,
+                "novel_correct": 257,
+                "novel_total": 512
+              }
+            ],
+            [
+              8,
+              {
+                "seen_correct": 1791,
+                "seen_total": 3584,
+                "novel_correct": 257,
+                "novel_total": 512
+              }
+            ],
+            [
+              16,
+              {
+                "seen_correct": 1791,
+                "seen_total": 3584,
+                "novel_correct": 257,
+                "novel_total": 512
+              }
+            ]
+          ],
+          "holdout": {
+            "seen_correct": 1791,
+            "seen_total": 3584,
+            "novel_correct": 257,
+            "novel_total": 512
+          },
+          "changes": {
+            "evidence_updates": 57344,
+            "plastic_link_changes": 331,
+            "representation_mutations": 0,
+            "width_promotions": 0,
+            "topology_changes": 0
+          },
+          "model_bytes": 26,
+          "global_width_bits": 16,
+          "train_ns": 351309,
+          "holdout_ns": 28542
+        },
+        {
+          "task": "opposed_links_with_exceptions",
+          "model": "link_only",
+          "validation_curve": [
+            [
+              1,
+              {
+                "seen_correct": 3103,
+                "seen_total": 3584,
+                "novel_correct": 445,
+                "novel_total": 512
+              }
+            ],
+            [
+              2,
+              {
+                "seen_correct": 3135,
+                "seen_total": 3584,
+                "novel_correct": 449,
+                "novel_total": 512
+              }
+            ],
+            [
+              4,
+              {
+                "seen_correct": 3135,
+                "seen_total": 3584,
+                "novel_correct": 449,
+                "novel_total": 512
+              }
+            ],
+            [
+              8,
+              {
+                "seen_correct": 3135,
+                "seen_total": 3584,
+                "novel_correct": 449,
+                "novel_total": 512
+              }
+            ],
+            [
+              16,
+              {
+                "seen_correct": 3135,
+                "seen_total": 3584,
+                "novel_correct": 449,
+                "novel_total": 512
+              }
+            ]
+          ],
+          "holdout": {
+            "seen_correct": 3135,
+            "seen_total": 3584,
+            "novel_correct": 449,
+            "novel_total": 512
+          },
+          "changes": {
+            "evidence_updates": 57344,
+            "plastic_link_changes": 552,
+            "representation_mutations": 0,
+            "width_promotions": 0,
+            "topology_changes": 0
+          },
+          "model_bytes": 1072,
+          "global_width_bits": null,
+          "train_ns": 272579,
+          "holdout_ns": 8552
+        },
+        {
+          "task": "opposed_links_with_exceptions",
+          "model": "link_local_bit_mutation",
+          "validation_curve": [
+            [
+              1,
+              {
+                "seen_correct": 3154,
+                "seen_total": 3584,
+                "novel_correct": 445,
+                "novel_total": 512
+              }
+            ],
+            [
+              2,
+              {
+                "seen_correct": 3204,
+                "seen_total": 3584,
+                "novel_correct": 449,
+                "novel_total": 512
+              }
+            ],
+            [
+              4,
+              {
+                "seen_correct": 3222,
+                "seen_total": 3584,
+                "novel_correct": 449,
+                "novel_total": 512
+              }
+            ],
+            [
+              8,
+              {
+                "seen_correct": 3233,
+                "seen_total": 3584,
+                "novel_correct": 449,
+                "novel_total": 512
+              }
+            ],
+            [
+              16,
+              {
+                "seen_correct": 3199,
+                "seen_total": 3584,
+                "novel_correct": 449,
+                "novel_total": 512
+              }
+            ]
+          ],
+          "holdout": {
+            "seen_correct": 3199,
+            "seen_total": 3584,
+            "novel_correct": 449,
+            "novel_total": 512
+          },
+          "changes": {
+            "evidence_updates": 57344,
+            "plastic_link_changes": 552,
+            "representation_mutations": 10414,
+            "width_promotions": 0,
+            "topology_changes": 0
+          },
+          "model_bytes": 1584,
+          "global_width_bits": null,
+          "train_ns": 539786,
+          "holdout_ns": 9927
+        },
+        {
+          "task": "opposed_links_with_exceptions",
+          "model": "link_sparse_conflict_evidence",
+          "validation_curve": [
+            [
+              1,
+              {
+                "seen_correct": 3103,
+                "seen_total": 3584,
+                "novel_correct": 445,
+                "novel_total": 512
+              }
+            ],
+            [
+              2,
+              {
+                "seen_correct": 3233,
+                "seen_total": 3584,
+                "novel_correct": 449,
+                "novel_total": 512
+              }
+            ],
+            [
+              4,
+              {
+                "seen_correct": 3477,
+                "seen_total": 3584,
+                "novel_correct": 449,
+                "novel_total": 512
+              }
+            ],
+            [
+              8,
+              {
+                "seen_correct": 3555,
+                "seen_total": 3584,
+                "novel_correct": 449,
+                "novel_total": 512
+              }
+            ],
+            [
+              16,
+              {
+                "seen_correct": 3568,
+                "seen_total": 3584,
+                "novel_correct": 449,
+                "novel_total": 512
+              }
+            ]
+          ],
+          "holdout": {
+            "seen_correct": 3568,
+            "seen_total": 3584,
+            "novel_correct": 449,
+            "novel_total": 512
+          },
+          "changes": {
+            "evidence_updates": 89054,
+            "plastic_link_changes": 4304,
+            "representation_mutations": 0,
+            "width_promotions": 0,
+            "topology_changes": 0
+          },
+          "model_bytes": 66608,
+          "global_width_bits": null,
+          "train_ns": 6841101,
+          "holdout_ns": 110409
+        }
+      ]
+    }
+  ]
+}

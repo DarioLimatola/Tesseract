@@ -1,0 +1,24 @@
+{
+  "cpu": "Intel Xeon Platinum 8370C",
+  "method": "Linux wait4, one complete CLI invocation per suite, release build, five default seeds, whole process including report serialization; shared host. Repeat matched shipped scores and source fingerprint.",
+  "suites": {
+    "depth": {
+      "user_s": 0.0,
+      "system_s": 0.004522,
+      "wall_s": 0.005221,
+      "peak_rss_kib": 9344
+    },
+    "majority-stack": {
+      "user_s": 0.004853,
+      "system_s": 0.0049889999999999995,
+      "wall_s": 0.010636,
+      "peak_rss_kib": 9600
+    },
+    "counters": {
+      "user_s": 0.233318,
+      "system_s": 0.0,
+      "wall_s": 0.234684,
+      "peak_rss_kib": 9984
+    }
+  }
+}
