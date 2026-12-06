@@ -6,7 +6,7 @@ use std::sync::atomic::{AtomicBool, Ordering};
 
 use clap::Parser;
 use eframe::egui;
-use tesseract_monitor::MonitorApp;
+use tesseract_monitor::{CognitiveLab, MonitorApp};
 
 #[derive(Parser)]
 #[command(
@@ -24,6 +24,12 @@ struct Cli {
     /// Open this run folder at start.
     #[arg(long)]
     open: Option<PathBuf>,
+    /// Start on the cognitive laboratory rather than the historical monitor.
+    #[arg(long)]
+    cognitive: bool,
+    /// Load cognitive reports from this separate directory.
+    #[arg(long)]
+    lab_reports: Option<PathBuf>,
     /// Save a picture of the window to this PNG file and quit (for checks).
     #[arg(long, hide = true)]
     screenshot: Option<PathBuf>,
@@ -31,6 +37,8 @@ struct Cli {
 
 struct Window {
     app: MonitorApp,
+    cognitive: CognitiveLab,
+    cognitive_selected: bool,
     screenshot: Option<PathBuf>,
     frames: u32,
     asked: bool,
@@ -39,7 +47,32 @@ struct Window {
 
 impl eframe::App for Window {
     fn ui(&mut self, ui: &mut egui::Ui, _frame: &mut eframe::Frame) {
-        self.app.ui(ui);
+        // Preserve the existing monitor; the cognitive laboratory is a separate page.
+        self.app.poll();
+        self.cognitive.poll();
+        let can_switch = !self.app.is_running() && !self.cognitive.is_running();
+        egui::Panel::top("laboratory-mode").show(ui, |ui| {
+            ui.horizontal(|ui| {
+                ui.strong("TESSERACT");
+                ui.separator();
+                ui.add_enabled_ui(can_switch, |ui| {
+                    ui.selectable_value(
+                        &mut self.cognitive_selected,
+                        false,
+                        "Historical laboratory",
+                    );
+                    ui.selectable_value(&mut self.cognitive_selected, true, "Cognitive Lab");
+                });
+                if !can_switch {
+                    ui.label("Experiment running");
+                }
+            });
+        });
+        if self.cognitive_selected {
+            self.cognitive.ui(ui);
+        } else {
+            self.app.ui(ui);
+        }
         let Some(path) = self.screenshot.clone() else {
             return;
         };
@@ -82,6 +115,10 @@ fn save_png(
 
 fn main() -> eframe::Result {
     let cli = Cli::parse();
+    let cognitive = match cli.lab_reports {
+        Some(dir) => CognitiveLab::from_directory(dir),
+        None => CognitiveLab::new(cli.runs.clone()),
+    };
     let mut app = MonitorApp::new(cli.configs, cli.runs);
     if let Some(dir) = &cli.open {
         app.open_run(dir);
@@ -95,6 +132,8 @@ fn main() -> eframe::Result {
     };
     let window = Window {
         app,
+        cognitive,
+        cognitive_selected: cli.cognitive,
         screenshot: cli.screenshot,
         frames: 0,
         asked: false,

@@ -3,7 +3,9 @@
 #![forbid(unsafe_code)]
 
 pub mod bits;
+pub mod credit;
 pub mod geometry;
+pub mod lab;
 pub mod logos;
 pub mod word;
 

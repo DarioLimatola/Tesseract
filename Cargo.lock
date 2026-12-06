@@ -2655,6 +2655,8 @@ dependencies = [
 name = "tesseract-ludus"
 version = "0.1.0"
 dependencies = [
+ "serde",
+ "serde_json",
  "tesseract-core",
 ]
 
@@ -2665,8 +2667,10 @@ dependencies = [
  "clap",
  "eframe",
  "png",
+ "serde_json",
  "tempfile",
  "tesseract-core",
+ "tesseract-ludus",
  "tesseract-run",
 ]
 

@@ -11,7 +11,9 @@
 
 pub mod app;
 pub mod chart;
+pub mod cognitive;
 pub mod theme;
 pub mod view;
 
 pub use app::MonitorApp;
+pub use cognitive::CognitiveLab;
