@@ -37,11 +37,11 @@ use std::ops::{BitAnd, BitOr, BitXor, Not};
 /// Fast rotations exist for 2, 4 and 8, where a digit never straddles the
 /// boundary of a 64-bit word. Larger sides work and are tested, but their
 /// middle axes rotate through the slow reference path.
-pub const SIDE: usize = 2;
+pub const SIDE: usize = 8;
 
 /// Number of axes inside one entity: the depth of the recursion below the
 /// entity. With `SIDE = 8`, `LEVELS = 4` gives the 8⁴-bit tesseract.
-pub const LEVELS: usize = 7;
+pub const LEVELS: usize = 4;
 
 // ---------------------------------------------------------------------
 // Everything below is derived.
