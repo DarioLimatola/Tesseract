@@ -6,6 +6,7 @@ members = [
     "crates/tesseract-tasks",
     "crates/tesseract-run",
     "crates/tesseract-monitor",
+    "crates/tesseract-ludus",
 ]
 
 [workspace.package]

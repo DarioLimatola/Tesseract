@@ -1,0 +1,15 @@
+[package]
+name = "tesseract-ludus"
+description = "Experimental cognitive foundations: D34, sparse geometry and Logos"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+authors.workspace = true
+
+[dependencies]
+tesseract-core.workspace = true
+
+[lints]
+workspace = true

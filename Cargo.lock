@@ -2652,6 +2652,13 @@ dependencies = [
 ]
 
 [[package]]
+name = "tesseract-ludus"
+version = "0.1.0"
+dependencies = [
+ "tesseract-core",
+]
+
+[[package]]
 name = "tesseract-monitor"
 version = "0.1.0"
 dependencies = [
